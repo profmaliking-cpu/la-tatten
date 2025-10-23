@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبار النهائي - برنامج LATATAN للإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .assessment-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .assessment-section {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .assessment-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .assessment-intro h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .assessment-intro p {
+            color: #7f8c8d;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .question-container {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            border-right: 4px solid #3498db;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        
+        .question-text {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .options-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .option {
+            display: flex;
+            align-items: center;
+            padding: 10px 15px;
+            background-color: #fff;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .option:hover {
+            background-color: #f1f9ff;
+            border-color: #3498db;
+        }
+        
+        .option.selected {
+            background-color: #e1f0fa;
+            border-color: #3498db;
+        }
+        
+        .option.correct {
+            background-color: #e8f8f5;
+            border-color: #2ecc71;
+        }
+        
+        .option.incorrect {
+            background-color: #fdedeb;
+            border-color: #e74c3c;
+        }
+        
+        .option input[type="radio"] {
+            margin-left: 10px;
+        }
+        
+        .option-text {
+            flex-grow: 1;
+        }
+        
+        .feedback {
+            margin-top: 15px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            display: none;
+        }
+        
+        .feedback.correct {
+            background-color: #e8f8f5;
+            color: #27ae60;
+            border-right: 4px solid #2ecc71;
+            display: block;
+        }
+        
+        .feedback.incorrect {
+            background-color: #fdedeb;
+            color: #c0392b;
+            border-right: 4px solid #e74c3c;
+            display: block;
+        }
+        
+        .assessment-controls {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+        
+        .progress-container {
+            width: 100%;
+            background-color: #f1f1f1;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            height: 10px;
+            overflow: hidden;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background-color: #3498db;
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        
+        .result-container {
+            text-align: center;
+            display: none;
+        }
+        
+        .result-container h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .score {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #3498db;
+            margin: 20px 0;
+        }
+        
+        .result-message {
+            margin-bottom: 20px;
+        }
+        
+        .certificate-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #2ecc71;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .certificate-button:hover {
+            background-color: #27ae60;
+        }
+        
+        .certificate-button i {
+            margin-left: 8px;
+        }
+        
+        .retry-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-right: 10px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .retry-button:hover {
+            background-color: #2980b9;
+        }
+        
+        .retry-button i {
+            margin-left: 8px;
+        }
+        
+        /* Name input form */
+        .name-input-container {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .name-input-container label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .name-input-container input {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .name-input-container button {
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .name-input-container button:hover {
+            background-color: #2980b9;
+        }
+        
+        @media (max-width: 768px) {
+            .assessment-controls {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .assessment-controls button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="شعار برنامج LATATAN للإقلاع عن التدخين">
+                <h1>برنامج LATATAN للإقلاع عن التدخين</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="index.html#modules">الوحدات التعليمية</a></li>
+                    <li><a href="index.html#interactive">التعلم التفاعلي</a></li>
+                    <li><a href="index.html#support">الدعم والمساعدة</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Assessment Header -->
+    <section class="module-header">
+        <div class="container">
+            <h1>الاختبار النهائي</h1>
+            <p>اختبر معلوماتك واحصل على شهادة إتمام برنامج LATATAN للإقلاع عن التدخين</p>
+        </div>
+    </section>
+
+    <!-- Assessment Content -->
+    <section class="assessment-content-section">
+        <div class="assessment-container">
+            <div class="assessment-section">
+                <div class="assessment-intro">
+                    <h2>اختبار إتمام البرنامج</h2>
+                    <p>أهلاً بك في الاختبار النهائي لبرنامج LATATAN للإقلاع عن التدخين. يتكون هذا الاختبار من 20 سؤالاً تغطي جميع الوحدات التعليمية التي درستها خلال البرنامج. للحصول على شهادة إتمام البرنامج، يجب عليك الإجابة بشكل صحيح على 70% من الأسئلة على الأقل.</p>
+                </div>
+                
+                <!-- Name Input Form -->
+                <div class="name-input-container" id="name-input-container">
+                    <label for="student-name">الرجاء إدخال اسمك الكامل قبل بدء الاختبار:</label>
+                    <input type="text" id="student-name" name="student-name" placeholder="الاسم الكامل" required>
+                    <button id="start-assessment-button">بدء الاختبار</button>
+                </div>
+                
+                <div id="assessment-content" style="display: none;">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    
+                    <div id="questions-container">
+                        <!-- Questions will be dynamically loaded here -->
+                    </div>
+                    
+                    <div class="assessment-controls">
+                        <button id="prev-button" class="btn btn-secondary" disabled>السابق</button>
+                        <button id="next-button" class="btn btn-primary">التالي</button>
+                    </div>
+                </div>
+                
+                <div class="result-container" id="result-container">
+                    <h2>نتيجة الاختبار</h2>
+                    <div class="score" id="score">0/20</div>
+                    <div class="result-message" id="result-message"></div>
+                    <a href="#" id="retry-button" class="retry-button"><i class="fas fa-redo"></i> إعادة الاختبار</a>
+                    <a href="https://usfrxjap.manus.space/certificate.html" id="certificate-button" class="certificate-button" target="_blank"><i class="fas fa-certificate"></i> الحصول على الشهادة</a>
+                    <a class="btn btn-outline-primary mt-3" href="https://usfrxjap.manus.space/certificate.html">
+                       استعراض أو طباعة الشهادة
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">
+                        <img src="images/logo-white.png" alt="شعار برنامج LATATAN للإقلاع عن التدخين">
+                    </div>
+                    <p>برنامج LATATAN للإقلاع عن التدخين هو مبادرة من قسم العلاج التنفسي بجامعة الملك عبدالعزيز، يهدف إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>روابط سريعة</h3>
+                        <ul>
+                            <li><a href="index.html#features">مميزات البرنامج</a></li>
+                            <li><a href="index.html#modules">الوحدات التعليمية</a></li>
+                            <li><a href="index.html#interactive">التعلم التفاعلي</a></li>
+                            <li><a href="index.html#support">الدعم والمساعدة</a></li>
+                            <li><a href="about.html">من نحن</a></li>
+                            <li><a href="contact.html">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>الوحدات التعليمية</h3>
+                        <ul>
+                            <li><a href="modules/basics.html">أساسيات التبغ</a></li>
+                            <li><a href="modules/products.html">أنواع منتجات التبغ</a></li>
+                            <li><a href="modules/nicotine.html">النيكوتين والمخاطر الصحية</a></li>
+                            <li><a href="modules/strategies.html">استراتيجيات الإقلاع</a></li>
+                            <li><a href="modules/policy.html">سياسة الجامعة بشأن التبغ</a></li>
+                            <li><a href="modules/benefits.html">فوائد الإقلاع</a></li>
+                            <li><a href="modules/clinics.html">عيادات الدعم</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>تواصل معنا</h3>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> قسم العلاج التنفسي، كلية العلوم الطبية التطبيقية، جامعة الملك عبدالعزيز، جدة</li>
+                            <li><i class="fas fa-phone"></i> 966-12-xxxxxxx</li>
+                            <li><i class="fas fa-envelope"></i> latatan@kau.edu.sa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2025 برنامج LATATAN للإقلاع عن التدخين - جامعة الملك عبدالعزيز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Assessment questions
+        const questions = [
+            {
+                question: "ما هي المادة الرئيسية المسببة للإدمان في التبغ؟",
+                options: ["النيكوتين", "القطران", "أول أكسيد الكربون", "الأمونيا"],
+                correctAnswer: 0,
+                feedback: {
+                    correct: "إجابة صحيحة! النيكوتين هو المادة الرئيسية المسببة للإدمان في التبغ.",
+                    incorrect: "إجابة خاطئة. النيكوتين هو المادة الرئيسية المسببة للإدمان في التبغ."
+                }
+            },
+            {
+                question: "كم عدد المواد الكيميائية الضارة الموجودة في دخان السجائر تقريباً؟",
+                options: ["حوالي 50 مادة", "حوالي 500 مادة", "حوالي 1000 مادة", "أكثر من 7000 مادة"],
+                correctAnswer: 3,
+                feedback: {
+                    correct: "إجابة صحيحة! يحتوي دخان السجائر على أكثر من 7000 مادة كيميائية، منها 70 مادة على الأقل مسببة للسرطان.",
+                    incorrect: "إجابة خاطئة. يحتوي دخان السجائر على أكثر من 7000 مادة كيميائية، منها 70 مادة على الأقل مسببة للسرطان."
+                }
+            },
+            {
+                question: "أي من الأمراض التالية لا يرتبط بالتدخين؟",
+                options: ["سرطان الرئة", "أمراض القلب", "مرض الزهايمر", "مرض السكري من النوع الأول"],
+                correctAnswer: 3,
+                feedback: {
+                    correct: "إجابة صحيحة! مرض السكري من النوع الأول هو مرض مناعي ذاتي ولا يرتبط مباشرة بالتدخين، بينما يرتبط التدخين بزيادة خطر الإصابة بمرض السكري من النوع الثاني.",
+                    incorrect: "إجابة خاطئة. مرض السكري من النوع الأول هو مرض مناعي ذاتي ولا يرتبط مباشرة بالتدخين، بينما يرتبط التدخين بزيادة خطر الإصابة بمرض السكري من النوع الثاني."
+                }
+            },
+            {
+                question: "ما هي المدة التي يستغرقها النيكوتين للوصول إلى الدماغ بعد استنشاق دخان السيجارة؟",
+                options: ["حوالي 10 ثوانٍ", "حوالي دقيقة واحدة", "حوالي 5 دقائق", "حوالي 30 دقيقة"],
+                correctAnswer: 0,
+                feedback: {
+                    correct: "إجابة صحيحة! يصل النيكوتين إلى الدماغ خلال 10 ثوانٍ فقط بعد استنشاق دخان السيجارة، مما يفسر سرعة تأثيره.",
+                    incorrect: "إجابة خاطئة. يصل النيكوتين إلى الدماغ خلال 10 ثوانٍ فقط بعد استنشاق دخان السيجارة، مما يفسر سرعة تأثيره."
+                }
+            },
+            {
+                question: "أي من منتجات التبغ التالية يعتبر الأكثر ضرراً على الصحة؟",
+                options: ["السجائر العادية", "السجائر الإلكترونية", "الشيشة (النرجيلة)", "السيجار"],
+                correctAnswer: 2,
+                feedback: {
+                    correct: "إجابة صحيحة! تعتبر الشيشة (النرجيلة) من أكثر منتجات التبغ ضرراً، حيث أن جلسة تدخين الشيشة لمدة ساعة تعادل تدخين 100-200 سيجارة من حيث كمية الدخان المستنشق.",
+                    incorrect: "إجابة خاطئة. تعتبر الشيشة (النرجيلة) من أكثر منتجات التبغ ضرراً، حيث أن جلسة تدخين الشيشة لمدة ساعة تعادل تدخين 100-200 سيجارة من حيث كمية الدخان المستنشق."
+                }
+            },
+            {
+                question: "ما هو التدخين السلبي؟",
+                options: ["التدخين بشكل متقطع وليس يومياً", "استنشاق دخان سجائر الآخرين", "التدخين بدون استنشاق الدخان", "تدخين السجائر منخفضة النيكوتين"],
+                correctAnswer: 1,
+                feedback: {
+                    correct: "إجابة صحيحة! التدخين السلبي هو استنشاق دخان سجائر الآخرين، وهو ضار بالصحة أيضاً ويمكن أن يسبب نفس الأمراض التي يسببها التدخين المباشر.",
+                    incorrect: "إجابة خاطئة. التدخين السلبي هو استنشاق دخان سجائر الآخرين، وهو ضار بالصحة أيضاً ويمكن أن يسبب نفس الأمراض التي يسببها التدخين المباشر."
+                }
+            },
+            {
+                question: "بعد كم ساعة من الإقلاع عن التدخين يخرج النيكوتين من الجسم بشكل كامل تقريباً؟",
+                options: ["بعد 2-3 ساعات", "بعد 12 ساعة", "بعد 48-72 ساعة", "بعد أسبوع كامل"],
+                correctAnswer: 2,
+                feedback: {
+                    correct: "إجابة صحيحة! يخرج النيكوتين من الجسم بشكل كامل تقريباً بعد 48-72 ساعة من الإقلاع عن التدخين.",
+                    incorrect: "إجابة خاطئة. يخرج النيكوتين من الجسم بشكل كامل تقريباً بعد 48-72 ساعة من الإقلاع عن التدخين."
+                }
+            },
+            {
+                question: "ما هي نسبة المدخنين الذين يحاولون الإقلاع عن التدخين سنوياً ولكنهم يفشلون بدون دعم؟",
+                options: ["حوالي 20%", "حوالي 40%", "حوالي 60%", "حوالي 80%"],
+                correctAnswer: 3,
+                feedback: {
+                    correct: "إجابة صحيحة! حوالي 80% من المدخنين يحاولون الإقلاع عن التدخين سنوياً ولكنهم يفشلون بدون دعم مناسب.",
+                    incorrect: "إجابة خاطئة. حوالي 80% من المدخنين يحاولون الإقلاع عن التدخين سنوياً ولكنهم يفشلون بدون دعم مناسب."
+                }
+            },
+            {
+                question: "ما هي أعراض انسحاب النيكوتين؟",
+                options: ["الصداع والأرق فقط", "زيادة الشهية والوزن فقط", "القلق والاكتئاب فقط", "جميع ما سبق"],
+                correctAnswer: 3,
+                feedback: {
+                    correct: "إجابة صحيحة! تشمل أعراض انسحاب النيكوتين الصداع، الأرق، زيادة الشهية، زيادة الوزن، القلق، الاكتئاب، وصعوبة التركيز.",
+                    incorrect: "إجابة خاطئة. تشمل أعراض انسحاب النيكوتين الصداع، الأرق، زيادة الشهية، زيادة الوزن، القلق، الاكتئاب، وصعوبة التركيز."
+                }
+            },
+            {
+                question: "ما هي المدة التي تستمر فيها أعراض انسحاب النيكوتين عادةً؟",
+                options: ["يوم أو يومين", "أسبوع واحد", "2-4 أسابيع", "6 أشهر أو أكثر"],
+                correctAnswer: 2,
+                feedback: {
+                    correct: "إجابة صحيحة! تستمر أعراض انسحاب النيكوتين عادةً لمدة 2-4 أسابيع، وتكون أشد في الأسبوع الأول ثم تبدأ بالتحسن تدريجياً.",
+                    incorrect: "إجابة خاطئة. تستمر أعراض انسحاب النيكوتين عادةً لمدة 2-4 أسابيع، وتكون أشد في الأسبوع الأول ثم تبدأ بالتحسن تدريجياً."
+                }
+            },
+            {
+                question: "ما هي نسبة الوفيات السنوية في العالم بسبب التدخين؟",
+                options: ["حوالي 1 مليون شخص", "حوالي 3 مليون شخص", "حوالي 5 مليون شخص", "حوالي 8 مليون شخص"],
+                correctAnswer: 3,
+                feedback: {
+                    correct: "إجابة صحيحة! يتسبب التدخين في وفاة حوالي 8 ملايين شخص سنوياً حول العالم، منهم حوالي 1.2 مليون شخص بسبب التدخين السلبي.",
+                    incorrect: "إجابة خاطئة. يتسبب التدخين في وفاة حوالي 8 ملايين شخص سنوياً حول العالم، منهم حوالي 1.2 مليون شخص بسبب التدخين السلبي."
+                }
+            },
+            {
+                question: "ما هي أفضل طريقة للإقلاع عن التدخين؟",
+                options: ["الإقلاع المفاجئ (التوقف الفوري)", "الإقلاع التدريجي (التقليل التدريجي)", "استخدام بدائل النيكوتين", "الجمع بين الدعم السلوكي وبدائل النيكوتين"],
+                correctAnswer: 3,
+                feedback: {
+                    correct: "إجابة صحيحة! الجمع بين الدعم السلوكي (مثل الاستشارة والدعم النفسي) وبدائل النيكوتين (مثل اللصقات والعلكة) هو الأكثر فعالية للإقلاع عن التدخين.",
+                    incorrect: "إجابة خاطئة. الجمع بين الدعم السلوكي (مثل الاستشارة والدعم النفسي) وبدائل النيكوتين (مثل اللصقات والعلكة) هو الأكثر فعالية للإقلاع عن التدخين."
+                }
+            },
+            {
+                question: "ما هي المدة التي يستغرقها الجسم لاستعادة وظائف الرئة الطبيعية بعد الإقلاع عن التدخين؟",
+                options: ["حوالي شهر واحد", "حوالي 3 أشهر", "حوالي 9 أشهر", "حوالي سنة إلى سنتين"],
+                correctAnswer: 2,
+                feedback: {
+                    correct: "إجابة صحيحة! يستغرق الجسم حوالي 9 أشهر لاستعادة وظائف الرئة الطبيعية بعد الإقلاع عن التدخين، حيث تتحسن قدرة الرئتين على التنظيف الذاتي وتقل السعال والالتهابات.",
+                    incorrect: "إجابة خاطئة. يستغرق الجسم حوالي 9 أشهر لاستعادة وظائف الرئة الطبيعية بعد الإقلاع عن التدخين، حيث تتحسن قدرة الرئتين على التنظيف الذاتي وتقل السعال والالتهابات."
+                }
+            },
+            {
+                question: "بعد كم سنة من الإقلاع عن التدخين ينخفض خطر الإصابة بأمراض القلب إلى مستوى غير المدخنين؟",
+                options: ["بعد سنة واحدة", "بعد 5 سنوات", "بعد 10 سنوات", "بعد 15 سنة"],
+                correctAnswer: 1,
+                feedback: {
+                    correct: "إجابة صحيحة! بعد 5 سنوات من الإقلاع عن التدخين، ينخفض خطر الإصابة بأمراض القلب والنوبات القلبية إلى مستوى مشابه لغير المدخنين.",
+                    incorrect: "إجابة خاطئة. بعد 5 سنوات من الإقلاع عن التدخين، ينخفض خطر الإصابة بأمراض القلب والنوبات القلبية إلى مستوى مشابه لغير المدخنين."
+                }
+            },
+            {
+                question: "ما هي نسبة المواد المسرطنة في دخان السجائر؟",
+                options: ["حوالي 1%", "حوالي 5%", "حوالي 10%", "حوالي 20%"],
+                correctAnswer: 1,
+                feedback: {
+                    correct: "إجابة صحيحة! حوالي 5% من المواد الكيميائية الموجودة في دخان السجائر هي مواد مسرطنة (أي حوالي 70 مادة من أصل 7000).",
+                    incorrect: "إجابة خاطئة. حوالي 5% من المواد الكيميائية الموجودة في دخان السجائر هي مواد مسرطنة (أي حوالي 70 مادة من أصل 7000)."
+                }
+            },
+            {
+                question: "ما هو متوسط العمر المفقود للمدخنين مقارنة بغير المدخنين؟",
+                options: ["حوالي 3-5 سنوات", "حوالي 7-10 سنوات", "حوالي 10-15 سنة", "حوالي 20-25 سنة"],
+                correctAnswer: 2,
+                feedback: {
+                    correct: "إجابة صحيحة! يفقد المدخنون في المتوسط حوالي 10-15 سنة من متوسط العمر المتوقع مقارنة بغير المدخنين.",
+                    incorrect: "إجابة خاطئة. يفقد المدخنون في المتوسط حوالي 10-15 سنة من متوسط العمر المتوقع مقارنة بغير المدخنين."
+                }
+            },
+            {
+                question: "ما هي نسبة النيكوتين التي يمتصها الجسم من السيجارة الواحدة؟",
+                options: ["حوالي 10%", "حوالي 30%", "حوالي 50%", "حوالي 90%"],
+                correctAnswer: 1,
+                feedback: {
+                    correct: "إجابة صحيحة! يمتص الجسم حوالي 30% من النيكوتين الموجود في السيجارة الواحدة، والباقي ينتشر في الهواء المحيط.",
+                    incorrect: "إجابة خاطئة. يمتص الجسم حوالي 30% من النيكوتين الموجود في السيجارة الواحدة، والباقي ينتشر في الهواء المحيط."
+                }
+            },
+            {
+                question: "ما هي المادة التي تسبب اصفرار الأسنان والأصابع عند المدخنين؟",
+                options: ["النيكوتين", "القطران", "أول أكسيد الكربون", "الأمونيا"],
+                correctAnswer: 1,
+                feedback: {
+                    correct: "إجابة صحيحة! القطران هو المادة التي تسبب اصفرار الأسنان والأصابع عند المدخنين، وهو أيضاً من المواد المسرطنة الرئيسية في دخان السجائر.",
+                    incorrect: "إجابة خاطئة. القطران هو المادة التي تسبب اصفرار الأسنان والأصابع عند المدخنين، وهو أيضاً من المواد المسرطنة الرئيسية في دخان السجائر."
+                }
+            },
+            {
+                question: "ما هي المادة التي تقلل من قدرة الدم على حمل الأكسجين في جسم المدخن؟",
+                options: ["النيكوتين", "القطران", "أول أكسيد الكربون", "الأمونيا"],
+                correctAnswer: 2,
+                feedback: {
+                    correct: "إجابة صحيحة! أول أكسيد الكربون يرتبط بالهيموجلوبين في الدم بدلاً من الأكسجين، مما يقلل من قدرة الدم على حمل الأكسجين إلى أنسجة الجسم.",
+                    incorrect: "إجابة خاطئة. أول أكسيد الكربون يرتبط بالهيموجلوبين في الدم بدلاً من الأكسجين، مما يقلل من قدرة الدم على حمل الأكسجين إلى أنسجة الجسم."
+                }
+            },
+            {
+                question: "ما هي نسبة المدخنين الذين يبدأون التدخين قبل سن 18 عاماً؟",
+                options: ["حوالي 30%", "حوالي 50%", "حوالي 70%", "حوالي 90%"],
+                correctAnswer: 3,
+                feedback: {
+                    correct: "إجابة صحيحة! حوالي 90% من المدخنين يبدأون التدخين قبل سن 18 عاماً، مما يؤكد أهمية برامج الوقاية والتوعية للشباب.",
+                    incorrect: "إجابة خاطئة. حوالي 90% من المدخنين يبدأون التدخين قبل سن 18 عاماً، مما يؤكد أهمية برامج الوقاية والتوعية للشباب."
+                }
+            }
+        ];
+        
+        // DOM elements
+        const nameInputContainer = document.getElementById('name-input-container');
+        const studentNameInput = document.getElementById('student-name');
+        const startAssessmentButton = document.getElementById('start-assessment-button');
+        const assessmentContent = document.getElementById('assessment-content');
+        const questionsContainer = document.getElementById('questions-container');
+        const prevButton = document.getElementById('prev-button');
+        const nextButton = document.getElementById('next-button');
+        const progressBar = document.getElementById('progress-bar');
+        const resultContainer = document.getElementById('result-container');
+        const scoreElement = document.getElementById('score');
+        const resultMessage = document.getElementById('result-message');
+        const retryButton = document.getElementById('retry-button');
+        const certificateButton = document.getElementById('certificate-button');
+        
+        // Variables
+        let currentQuestion = 0;
+        let score = 0;
+        let userAnswers = [];
+        let studentName = '';
+        
+        // Check for name parameter in URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const nameParam = urlParams.get('name');
+        
+        if (nameParam) {
+            studentName = nameParam;
+            localStorage.setItem('user_name', studentName);
+            nameInputContainer.style.display = 'none';
+            assessmentContent.style.display = 'block';
+            loadQuestion(currentQuestion);
+        }
+        
+        // Start assessment button click event
+        startAssessmentButton.addEventListener('click', function() {
+            studentName = studentNameInput.value.trim();
+            
+            if (studentName === '') {
+                alert('الرجاء إدخال اسمك الكامل قبل بدء الاختبار');
+                return;
+            }
+            
+            localStorage.setItem('user_name', studentName);
+            nameInputContainer.style.display = 'none';
+            assessmentContent.style.display = 'block';
+            loadQuestion(currentQuestion);
+        });
+        
+        // Load question function
+        function loadQuestion(index) {
+            // Update progress bar
+            progressBar.style.width = `${((index + 1) / questions.length) * 100}%`;
+            
+            // Create question element
+            const question = questions[index];
+            const questionElement = document.createElement('div');
+            questionElement.className = 'question-container';
+            questionElement.id = `question-${index}`;
+            
+            // Question number and text
+            const questionNumber = document.createElement('div');
+            questionNumber.className = 'question-number';
+            questionNumber.textContent = `السؤال ${index + 1} من ${questions.length}`;
+            
+            const questionText = document.createElement('div');
+            questionText.className = 'question-text';
+            questionText.textContent = question.question;
+            
+            // Options container
+            const optionsContainer = document.createElement('div');
+            optionsContainer.className = 'options-container';
+            
+            // Create options
+            question.options.forEach((option, optionIndex) => {
+                const optionElement = document.createElement('div');
+                optionElement.className = 'option';
+                optionElement.dataset.index = optionIndex;
+                
+                const radioInput = document.createElement('input');
+                radioInput.type = 'radio';
+                radioInput.name = `question-${index}`;
+                radioInput.id = `question-${index}-option-${optionIndex}`;
+                radioInput.value = optionIndex;
+                
+                if (userAnswers[index] !== undefined && userAnswers[index] === optionIndex) {
+                    radioInput.checked = true;
+                    optionElement.classList.add('selected');
+                }
+                
+                const optionText = document.createElement('label');
+                optionText.className = 'option-text';
+                optionText.htmlFor = `question-${index}-option-${optionIndex}`;
+                optionText.textContent = option;
+                
+                optionElement.appendChild(radioInput);
+                optionElement.appendChild(optionText);
+                
+                optionElement.addEventListener('click', function() {
+                    // Remove selected class from all options
+                    const options = optionsContainer.querySelectorAll('.option');
+                    options.forEach(opt => opt.classList.remove('selected'));
+                    
+                    // Add selected class to clicked option
+                    this.classList.add('selected');
+                    
+                    // Check radio input
+                    radioInput.checked = true;
+                    
+                    // Save user answer
+                    userAnswers[index] = optionIndex;
+                });
+                
+                optionsContainer.appendChild(optionElement);
+            });
+            
+            // Append elements to question container
+            questionElement.appendChild(questionNumber);
+            questionElement.appendChild(questionText);
+            questionElement.appendChild(optionsContainer);
+            
+            // Clear questions container and append new question
+            questionsContainer.innerHTML = '';
+            questionsContainer.appendChild(questionElement);
+            
+            // Update buttons
+            prevButton.disabled = index === 0;
+            nextButton.textContent = index === questions.length - 1 ? 'إنهاء الاختبار' : 'التالي';
+        }
+        
+        // Next button click event
+        nextButton.addEventListener('click', function() {
+            if (currentQuestion === questions.length - 1) {
+                // End of assessment
+                finishAssessment();
+            } else {
+                // Move to next question
+                currentQuestion++;
+                loadQuestion(currentQuestion);
+            }
+        });
+        
+        // Previous button click event
+        prevButton.addEventListener('click', function() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                loadQuestion(currentQuestion);
+            }
+        });
+        
+        // Finish assessment function
+        function finishAssessment() {
+            // Calculate score
+            score = 0;
+            userAnswers.forEach((answer, index) => {
+                if (answer === questions[index].correctAnswer) {
+                    score++;
+                }
+            });
+            
+            // Update score element
+            scoreElement.textContent = `${score}/${questions.length}`;
+            
+            // Calculate percentage
+            const percentage = (score / questions.length) * 100;
+            
+            // Update result message
+            if (percentage >= 70) {
+                resultMessage.textContent = 'تهانينا! لقد اجتزت الاختبار بنجاح وأصبحت مؤهلاً للحصول على شهادة إتمام برنامج LATATAN للإقلاع عن التدخين.';
+                certificateButton.style.display = 'inline-block';
+            } else {
+                resultMessage.textContent = 'للأسف، لم تتمكن من اجتياز الاختبار. يجب عليك الحصول على 70% على الأقل من الإجابات الصحيحة للحصول على الشهادة. يمكنك إعادة المحاولة.';
+                certificateButton.style.display = 'none';
+            }
+            
+            // Save assessment data to localStorage
+            localStorage.setItem('assessment_score', score);
+            localStorage.setItem('assessment_total', questions.length);
+            localStorage.setItem('assessment_date', new Date().toISOString().split('T')[0]);
+            
+            // Update certificate URL with name parameter
+            const certificateUrl = `https://usfrxjap.manus.space/certificate.html?name=${encodeURIComponent(studentName)}`;
+            certificateButton.href = certificateUrl;
+            document.querySelector('.btn-outline-primary').href = certificateUrl;
+            
+            // Hide assessment content and show result
+            assessmentContent.style.display = 'none';
+            resultContainer.style.display = 'block';
+        }
+        
+        // Retry button click event
+        retryButton.addEventListener('click', function() {
+            // Reset variables
+            currentQuestion = 0;
+            score = 0;
+            userAnswers = [];
+            
+            // Hide result and show assessment content
+            resultContainer.style.display = 'none';
+            assessmentContent.style.display = 'block';
+            
+            // Load first question
+            loadQuestion(currentQuestion);
+        });
+    </script>
+</body>
+</html>

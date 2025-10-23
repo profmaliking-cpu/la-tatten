@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيناريوهات الحياة الواقعية - برنامج الإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="../images/logo.png" alt="شعار برنامج الإقلاع عن التدخين">
+                <h1>برنامج الإقلاع عن التدخين</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                    <li><a href="../index.html#interactive" class="active">التعلم التفاعلي</a></li>
+                    <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                    <li><a href="../login.html" class="btn btn-secondary">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Interactive Header -->
+    <section class="module-header">
+        <div class="container">
+            <h1>سيناريوهات الحياة الواقعية</h1>
+            <p>تعلم كيفية التعامل مع المواقف الصعبة التي قد تواجهها أثناء رحلة الإقلاع عن التدخين</p>
+        </div>
+    </section>
+
+    <!-- Interactive Content -->
+    <section class="interactive-content-section">
+        <div class="container">
+            <div class="intro-text">
+                <p>في رحلة الإقلاع عن التدخين، ستواجه العديد من المواقف الصعبة التي قد تشكل تحدياً لقرارك. هذه السيناريوهات تحاكي مواقف حقيقية قد تتعرض لها، وتساعدك على التفكير في كيفية التعامل معها بفعالية. اختر الاستجابة التي تراها مناسبة، وتعلم من التغذية الراجعة لتطوير مهاراتك في مقاومة الرغبة في التدخين.</p>
+            </div>
+
+            <div class="scenarios-container">
+                <div class="scenario" id="scenario1">
+                    <div class="scenario-header">
+                        <h2>السيناريو الأول: ضغط الأصدقاء</h2>
+                    </div>
+                    <div class="scenario-content">
+                        <div class="scenario-description">
+                            <p>أنت في جلسة مع أصدقائك، وبعضهم يدخن. يقدم لك أحدهم سيجارة قائلاً: "خذ واحدة فقط، لن تضرك. ألا تشتاق للتدخين؟"</p>
+                            <img src="../images/scenario_friends.jpg" alt="ضغط الأصدقاء" class="scenario-image">
+                        </div>
+                        <div class="scenario-options">
+                            <h3>كيف ستتصرف؟</h3>
+                            <div class="option" data-score="1" data-feedback="هذه استجابة ضعيفة. الاستسلام للضغط يعيدك إلى نقطة البداية ويضعف قرارك بالإقلاع.">
+                                <p>أخذ السيجارة والتدخين معهم، فواحدة فقط لن تضر.</p>
+                            </div>
+                            <div class="option" data-score="2" data-feedback="هذه استجابة متوسطة. رغم أنك رفضت، إلا أن الاعتذار قد يوحي بأنك تشعر بالذنب لرفضك، مما قد يشجعهم على الإصرار في المستقبل.">
+                                <p>رفض السيجارة بلطف والاعتذار: "آسف، لا أريد التدخين الآن."</p>
+                            </div>
+                            <div class="option" data-score="4" data-feedback="هذه استجابة جيدة. أنت واضح وحازم في رفضك، وتذكر نفسك والآخرين بالتزامك بالإقلاع.">
+                                <p>رفض بحزم: "شكراً، لقد أقلعت عن التدخين وملتزم بقراري."</p>
+                            </div>
+                            <div class="option" data-score="5" data-feedback="هذه استجابة ممتازة! أنت لا تكتفي بالرفض، بل تحول الموقف إلى فرصة إيجابية وتقترح بديلاً صحياً، مما يعزز التزامك ويشجع الآخرين.">
+                                <p>رفض واقتراح بديل: "لا، شكراً. لقد أقلعت عن التدخين وأشعر بتحسن كبير. ما رأيكم أن نذهب لممارسة رياضة المشي بدلاً من ذلك؟"</p>
+                            </div>
+                        </div>
+                        <div class="scenario-feedback" style="display: none;">
+                            <h3>التغذية الراجعة</h3>
+                            <div class="feedback-content"></div>
+                            <div class="tips">
+                                <h4>نصائح للتعامل مع ضغط الأصدقاء:</h4>
+                                <ul>
+                                    <li>كن واضحاً وحازماً في رفضك، دون الحاجة للاعتذار.</li>
+                                    <li>أخبر أصدقاءك مسبقاً بقرارك الإقلاع عن التدخين واطلب دعمهم.</li>
+                                    <li>اقترح أنشطة بديلة لا تتضمن التدخين.</li>
+                                    <li>تذكر أسبابك للإقلاع عن التدخين وكررها لنفسك.</li>
+                                    <li>ابحث عن أصدقاء داعمين لقرارك أو انضم لمجموعات دعم.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scenario" id="scenario2">
+                    <div class="scenario-header">
+                        <h2>السيناريو الثاني: التعامل مع التوتر</h2>
+                    </div>
+                    <div class="scenario-content">
+                        <div class="scenario-description">
+                            <p>أنت تمر بيوم عصيب في الجامعة، لديك اختبار مهم غداً ولم تنته من المذاكرة بعد. تشعر بالتوتر الشديد، وتتذكر كيف كان التدخين يساعدك على الاسترخاء في مثل هذه المواقف.</p>
+                            <img src="../images/scenario_stress.jpg" alt="التعامل مع التوتر" class="scenario-image">
+                        </div>
+                        <div class="scenario-options">
+                            <h3>كيف ستتصرف؟</h3>
+                            <div class="option" data-score="1" data-feedback="هذه استجابة ضعيفة. العودة للتدخين عند التوتر تعزز الاعتقاد الخاطئ بأن السجائر تساعد في التعامل مع الضغط، بينما هي في الواقع تزيد من مستويات التوتر على المدى الطويل.">
+                                <p>شراء علبة سجائر والتدخين للتخفيف من التوتر، ثم العودة للإقلاع بعد الاختبار.</p>
+                            </div>
+                            <div class="option" data-score="3" data-feedback="هذه استجابة متوسطة. رغم أنك تحاول الاستمرار في المذاكرة، إلا أن تجاهل مشاعر التوتر دون معالجتها قد يؤدي إلى تراكمها وزيادة الرغبة في التدخين لاحقاً.">
+                                <p>تجاهل الرغبة في التدخين والاستمرار في المذاكرة، مع محاولة عدم التفكير في الأمر.</p>
+                            </div>
+                            <div class="option" data-score="4" data-feedback="هذه استجابة جيدة. أخذ استراحة قصيرة وممارسة تمارين التنفس يساعد في تقليل التوتر بطريقة صحية، ويمنحك فرصة لاستعادة التركيز.">
+                                <p>أخذ استراحة قصيرة من المذاكرة وممارسة تمارين التنفس العميق لمدة 5 دقائق.</p>
+                            </div>
+                            <div class="option" data-score="5" data-feedback="هذه استجابة ممتازة! أنت تتعامل مع التوتر بطريقة شاملة: تمارين التنفس للاسترخاء الفوري، النشاط البدني لتفريغ التوتر، وتنظيم وقت المذاكرة لتقليل الضغط. هذه استراتيجيات فعالة للتعامل مع التوتر دون اللجوء للتدخين.">
+                                <p>أخذ استراحة، ممارسة تمارين التنفس العميق، ثم المشي السريع لمدة 15 دقيقة، والعودة للمذاكرة بعد تقسيم المهام إلى أجزاء أصغر يمكن إنجازها.</p>
+                            </div>
+                        </div>
+                        <div class="scenario-feedback" style="display: none;">
+                            <h3>التغذية الراجعة</h3>
+                            <div class="feedback-content"></div>
+                            <div class="tips">
+                                <h4>نصائح للتعامل مع التوتر دون اللجوء للتدخين:</h4>
+                                <ul>
+                                    <li>تعلم تقنيات الاسترخاء مثل التنفس العميق والتأمل.</li>
+                                    <li>مارس النشاط البدني بانتظام، حتى لو كان مجرد المشي لمدة 10-15 دقيقة.</li>
+                                    <li>قسم المهام الكبيرة إلى خطوات صغيرة يمكن إدارتها.</li>
+                                    <li>احصل على قسط كافٍ من النوم وتناول طعاماً صحياً.</li>
+                                    <li>تحدث مع شخص تثق به عن مشاعرك ومصادر التوتر.</li>
+                                    <li>جرب تقنيات تشتيت الانتباه مثل العد التنازلي من 100 أو تغيير النشاط.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scenario" id="scenario3">
+                    <div class="scenario-header">
+                        <h2>السيناريو الثالث: المناسبات الاجتماعية</h2>
+                    </div>
+                    <div class="scenario-content">
+                        <div class="scenario-description">
+                            <p>أنت في حفل عائلي، وتلاحظ مجموعة من الأقارب يدخنون في الشرفة. كنت معتاداً على الانضمام إليهم في السابق، وتشعر بالرغبة في التدخين والانضمام للمجموعة للمشاركة في الأحاديث.</p>
+                            <img src="../images/scenario_social.jpg" alt="المناسبات الاجتماعية" class="scenario-image">
+                        </div>
+                        <div class="scenario-options">
+                            <h3>كيف ستتصرف؟</h3>
+                            <div class="option" data-score="1" data-feedback="هذه استجابة ضعيفة. الانضمام للمدخنين والتدخين معهم يعيدك إلى العادة القديمة ويضعف قرارك بالإقلاع.">
+                                <p>الانضمام إليهم والتدخين معهم، فهذه مناسبة خاصة ولن تتكرر كثيراً.</p>
+                            </div>
+                            <div class="option" data-score="2" data-feedback="هذه استجابة ضعيفة نسبياً. رغم أنك لا تدخن، إلا أن الجلوس مع المدخنين يعرضك للتدخين السلبي ويزيد من إغراء العودة للتدخين.">
+                                <p>الانضمام إليهم في الشرفة دون تدخين، والمشاركة في الأحاديث.</p>
+                            </div>
+                            <div class="option" data-score="4" data-feedback="هذه استجابة جيدة. أنت تتجنب موقف الإغراء وتبقى في منطقة آمنة، مع الاستمرار في المشاركة الاجتماعية.">
+                                <p>البقاء داخل المنزل والمشاركة في الأحاديث مع غير المدخنين، وتجنب الذهاب إلى الشرفة.</p>
+                            </div>
+                            <div class="option" data-score="5" data-feedback="هذه استجابة ممتازة! أنت تأخذ زمام المبادرة لخلق بيئة اجتماعية إيجابية بعيداً عن التدخين، وتشجع الآخرين على المشاركة في نشاط ممتع.">
+                                <p>اقتراح نشاط داخلي ممتع مثل لعبة جماعية أو مسابقة، ودعوة الجميع للمشاركة، مما يخلق بديلاً إيجابياً للتجمع في الشرفة للتدخين.</p>
+                            </div>
+                        </div>
+                        <div class="scenario-feedback" style="display: none;">
+                            <h3>التغذية الراجعة</h3>
+                            <div class="feedback-content"></div>
+                            <div class="tips">
+                                <h4>نصائح للتعامل مع المناسبات الاجتماعية:</h4>
+                                <ul>
+                                    <li>أخبر أصدقاءك وعائلتك مسبقاً بقرارك الإقلاع عن التدخين واطلب دعمهم.</li>
+                                    <li>تجنب الأماكن التي يتجمع فيها المدخنون.</li>
+                                    <li>اصطحب صديقاً غير مدخن للمناسبات الاجتماعية للدعم.</li>
+                                    <li>اقترح أنشطة بديلة لا تتضمن التدخين.</li>
+                                    <li>احمل معك بدائل للتعامل مع الرغبة في التدخين (علكة، أقلام، وجبات خفيفة صحية).</li>
+                                    <li>حدد وقتاً محدداً للبقاء في المناسبة إذا كنت تتوقع صعوبة في مقاومة الرغبة في التدخين.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scenario" id="scenario4">
+                    <div class="scenario-header">
+                        <h2>السيناريو الرابع: الانتكاسة</h2>
+                    </div>
+                    <div class="scenario-content">
+                        <div class="scenario-description">
+                            <p>بعد شهر من الإقلاع عن التدخين، تعرضت لموقف ضاغط وانتكست ودخنت سيجارة واحدة. تشعر بالإحباط والفشل، وتفكر في أن محاولة الإقلاع لم تنجح.</p>
+                            <img src="../images/scenario_relapse.jpg" alt="التعامل مع الانتكاسة" class="scenario-image">
+                        </div>
+                        <div class="scenario-options">
+                            <h3>كيف ستتصرف؟</h3>
+                            <div class="option" data-score="1" data-feedback="هذه استجابة ضعيفة. الاستسلام بعد انتكاسة واحدة يضيع كل الجهد الذي بذلته خلال الشهر الماضي. الانتكاسة جزء طبيعي من رحلة الإقلاع ولا تعني الفشل.">
+                                <p>الاستسلام والعودة للتدخين، فقد فشلت المحاولة على أي حال.</p>
+                            </div>
+                            <div class="option" data-score="3" data-feedback="هذه استجابة متوسطة. رغم أنك تحاول الاستمرار في الإقلاع، إلا أن تجاهل الانتكاسة دون تحليل أسبابها قد يؤدي إلى تكرارها في المستقبل.">
+                                <p>اعتبار ما حدث مجرد هفوة، ومحاولة نسيان الأمر والاستمرار في الإقلاع.</p>
+                            </div>
+                            <div class="option" data-score="4" data-feedback="هذه استجابة جيدة. أنت تعترف بالانتكاسة وتتعلم منها، وتطلب المساعدة المتخصصة، مما يزيد من فرص نجاحك في المستقبل.">
+                                <p>التفكير في أسباب الانتكاسة وتدوينها، ثم التواصل مع عيادة الإقلاع عن التدخين لطلب المشورة.</p>
+                            </div>
+                            <div class="option" data-score="5" data-feedback="هذه استجابة ممتازة! أنت تتعامل مع الانتكاسة بشكل شامل: تحليل الأسباب، تعديل الخطة، طلب الدعم، والتركيز على النجاحات السابقة. هذه الاستراتيجية تحول الانتكاسة إلى فرصة للتعلم والنمو.">
+                                <p>تحليل الموقف الذي أدى للانتكاسة، وتعديل خطة الإقلاع لتجنب مثل هذه المواقف مستقبلاً، والتواصل مع عيادة الإقلاع عن التدخين ومجموعة الدعم، وتذكير نفسك بنجاحك في الامتناع عن التدخين لمدة شهر كامل.</p>
+                            </div>
+                        </div>
+                        <div class="scenario-feedback" style="display: none;">
+                            <h3>التغذية الراجعة</h3>
+                            <div class="feedback-content"></div>
+                            <div class="tips">
+                                <h4>نصائح للتعامل مع الانتكاسة:</h4>
+                                <ul>
+                                    <li>تذكر أن الانتكاسة جزء طبيعي من عملية الإقلاع وليست فشلاً.</li>
+                                    <li>حلل الموقف الذي أدى إلى الانتكاسة وتعلم منه.</li>
+                                    <li>جدد التزامك بالإقلاع فوراً، ولا تنتظر.</li>
+                                    <li>راجع وعدل خطة الإقلاع الخاصة بك.</li>
+                                    <li>تواصل مع نظام الدعم الخاص بك (أصدقاء، عائلة، مجموعات دعم، عيادة الإقلاع).</li>
+                                    <li>ركز على نجاحاتك السابقة وليس على الانتكاسة.</li>
+                                    <li>كن لطيفاً مع نفسك وتجنب النقد الذاتي القاسي.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scenario" id="scenario5">
+                    <div class="scenario-header">
+                        <h2>السيناريو الخامس: الرغبة الشديدة في التدخين</h2>
+                    </div>
+                    <div class="scenario-content">
+                        <div class="scenario-description">
+                            <p>أنت تدرس في المكتبة، وفجأة تشعر برغبة شديدة في التدخين. تتذكر رائحة السجائر وشعور الاسترخاء الذي كان يصاحبها. الرغبة قوية جداً لدرجة أنك تجد صعوبة في التركيز على الدراسة.</p>
+                            <img src="../images/scenario_craving.jpg" alt="الرغبة الشديدة في التدخين" class="scenario-image">
+                        </div>
+                        <div class="scenario-options">
+                            <h3>كيف ستتصرف؟</h3>
+                            <div class="option" data-score="1" data-feedback="هذه استجابة ضعيفة. الاستسلام للرغبة الشديدة يعيدك إلى دائرة التدخين ويضعف قرارك بالإقلاع.">
+                                <p>مغادرة المكتبة والذهاب لشراء علبة سجائر، فالرغبة شديدة جداً ولا يمكن مقاومتها.</p>
+                            </div>
+                            <div class="option" data-score="2" data-feedback="هذه استجابة ضعيفة نسبياً. رغم أنك تحاول الاستمرار في الدراسة، إلا أن تجاهل الرغبة الشديدة دون التعامل معها قد يؤدي إلى تفاقمها وصعوبة مقاومتها لاحقاً.">
+                                <p>محاولة تجاهل الرغبة والاستمرار في الدراسة، مع التفكير في أنها ستزول مع الوقت.</p>
+                            </div>
+                            <div class="option" data-score="4" data-feedback="هذه استجابة جيدة. شرب الماء وتناول وجبة خفيفة يساعد في تقليل الرغبة الشديدة، كما أن المشي يساعد في تشتيت الانتباه وتفريغ التوتر.">
+                                <p>أخذ استراحة قصيرة، شرب كوب من الماء، تناول وجبة خفيفة صحية، والمشي لمدة 5 دقائق حول المكتبة.</p>
+                            </div>
+                            <div class="option" data-score="5" data-feedback="هذه استجابة ممتازة! أنت تستخدم مجموعة متنوعة من الاستراتيجيات للتعامل مع الرغبة الشديدة: تقنية التأخير، تشتيت الانتباه، التنفس العميق، والتذكير بالأسباب. هذه الاستراتيجية الشاملة تزيد من فرص نجاحك في مقاومة الرغبة.">
+                                <p>تطبيق قاعدة الـ 4 دقائق (تأخير التدخين لمدة 4 دقائق)، شرب الماء، ممارسة تمارين التنفس العميق، المشي قليلاً، قراءة قائمة الأسباب التي دفعتك للإقلاع عن التدخين والتي تحتفظ بها في محفظتك.</p>
+                            </div>
+                        </div>
+                        <div class="scenario-feedback" style="display: none;">
+                            <h3>التغذية الراجعة</h3>
+                            <div class="feedback-content"></div>
+                            <div class="tips">
+                                <h4>نصائح للتعامل مع الرغبة الشديدة في التدخين:</h4>
+                                <ul>
+                                    <li>تذكر أن الرغبة الشديدة تستمر عادة لمدة 3-5 دقائق فقط ثم تخف.</li>
+                                    <li>طبق قاعدة الـ 4 دقائق: أخّر التدخين لمدة 4 دقائق وانشغل بشيء آخر.</li>
+                                    <li>اشرب الماء ببطء وبكميات كبيرة.</li>
+                                    <li>مارس تمارين التنفس العميق: استنشق لمدة 4 ثوانٍ، احبس النفس لمدة 4 ثوانٍ، ثم ازفر لمدة 6 ثوانٍ.</li>
+                                    <li>غيّر نشاطك أو موقعك.</li>
+                                    <li>استخدم تقنيات تشتيت الانتباه مثل العد التنازلي من 100 أو تكرار عبارة إيجابية.</li>
+                                    <li>احمل معك دائماً بدائل مثل العلكة الخالية من السكر أو أعواد القرفة.</li>
+                                    <li>احتفظ بقائمة أسبابك للإقلاع عن التدخين واقرأها عند الشعور بالرغبة الشديدة.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scenarios-results" style="display: none;">
+                <h2>نتائجك النهائية</h2>
+                <div class="results-content">
+                    <div class="score-container">
+                        <div class="score">0</div>
+                        <div class="score-label">من 25</div>
+                    </div>
+                    <div class="score-message"></div>
+                </div>
+                <div class="results-feedback">
+                    <h3>ملاحظات عامة</h3>
+                    <p>تذكر أن التعامل مع المواقف الصعبة يتطلب التدريب والممارسة. كلما واجهت هذه المواقف بنجاح، زادت ثقتك بنفسك وقدرتك على الاستمرار في الإقلاع عن التدخين.</p>
+                    <p>يمكنك إعادة هذا التمرين عدة مرات لتحسين مهاراتك في التعامل مع المواقف المختلفة.</p>
+                </div>
+                <div class="results-actions">
+                    <button class="btn btn-primary" id="restart-scenarios">إعادة التمرين</button>
+                    <a href="../interactive/refusal.html" class="btn btn-secondary">الانتقال إلى تمارين رفض التدخين</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">
+                        <img src="../images/logo-white.png" alt="شعار برنامج الإقلاع عن التدخين">
+                    </div>
+                    <p>برنامج الإقلاع عن التدخين هو مبادرة من قسم العلاج التنفسي بجامعة الملك عبدالعزيز، يهدف إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>روابط سريعة</h3>
+                        <ul>
+                            <li><a href="../index.html#features">مميزات البرنامج</a></li>
+                            <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                            <li><a href="../index.html#interactive">التعلم التفاعلي</a></li>
+                            <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                            <li><a href="../about.html">عن البرنامج</a></li>
+                            <li><a href="../contact.html">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>الوحدات التعليمية</h3>
+                        <ul>
+                            <li><a href="../modules/basics.html">أساسيات التبغ</a></li>
+                            <li><a href="../modules/products.html">أنواع منتجات التبغ</a></li>
+                            <li><a href="../modules/nicotine.html">النيكوتين والمخاطر الصحية</a></li>
+                            <li><a href="../modules/strategies.html">استراتيجيات الإقلاع</a></li>
+                            <li><a href="../modules/policy.html">سياسة الجامعة بشأن التبغ</a></li>
+                            <li><a href="../modules/benefits.html">فوائد الإقلاع</a></li>
+                            <li><a href="../modules/clinics.html">عيادات الدعم</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>تواصل معنا</h3>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> قسم العلاج التنفسي، كلية العلوم الطبية التطبيقية، جامعة الملك عبدالعزيز، جدة</li>
+                            <li><i class="fas fa-phone"></i> 966-12-xxxxxxx</li>
+                            <li><i class="fas fa-envelope"></i> smokingcessation@kau.edu.sa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2025 برنامج الإقلاع عن التدخين - جامعة الملك عبدالعزيز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Variables to track progress
+            let currentScenario = 1;
+            let totalScenarios = document.querySelectorAll('.scenario').length;
+            let totalScore = 0;
+            let scenariosCompleted = 0;
+
+            // Add click event to all options
+            document.querySelectorAll('.option').forEach(option => {
+                option.addEventListener('click', function() {
+                    // Get the parent scenario
+                    const scenario = this.closest('.scenario');
+                    
+                    // Remove active class from all options in this scenario
+                    scenario.querySelectorAll('.option').forEach(opt => {
+                        opt.classList.remove('active');
+                    });
+                    
+                    // Add active class to selected option
+                    this.classList.add('active');
+                    
+                    // Get score and feedback
+                    const score = parseInt(this.getAttribute('data-score'));
+                    const feedback = this.getAttribute('data-feedback');
+                    
+                    // Update feedback content
+                    const feedbackContent = scenario.querySelector('.feedback-content');
+                    feedbackContent.innerHTML = feedback;
+                    
+                    // Show feedback section
+                    scenario.querySelector('.scenario-feedback').style.display = 'block';
+                    
+                    // Update score
+                    totalScore += score;
+                    scenariosCompleted++;
+                    
+                    // Check if all scenarios are completed
+                    if (scenariosCompleted === totalScenarios) {
+                        // Show results
+                        document.querySelector('.scenarios-results').style.display = 'block';
+                        document.querySelector('.score').textContent = totalScore;
+                        
+                        // Update score message based on total score
+                        const scoreMessage = document.querySelector('.score-message');
+                        if (totalScore >= 20) {
+                            scoreMessage.textContent = 'ممتاز! لديك مهارات قوية في التعامل مع المواقف الصعبة. استمر في تطبيق هذه الاستراتيجيات في حياتك اليومية.';
+                            scoreMessage.className = 'score-message excellent';
+                        } else if (totalScore >= 15) {
+                            scoreMessage.textContent = 'جيد جداً! لديك فهم جيد لكيفية التعامل مع المواقف الصعبة. مع قليل من الممارسة، ستصبح أكثر مهارة.';
+                            scoreMessage.className = 'score-message very-good';
+                        } else if (totalScore >= 10) {
+                            scoreMessage.textContent = 'جيد! لديك بعض المهارات الجيدة، لكنك تحتاج إلى تطوير استراتيجيات أفضل للتعامل مع بعض المواقف.';
+                            scoreMessage.className = 'score-message good';
+                        } else {
+                            scoreMessage.textContent = 'تحتاج إلى مزيد من التدريب على مهارات التعامل مع المواقف الصعبة. لا تقلق، مع الممارسة والوقت ستتحسن مهاراتك.';
+                            scoreMessage.className = 'score-message needs-improvement';
+                        }
+                        
+                        // Scroll to results
+                        document.querySelector('.scenarios-results').scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            });
+
+            // Restart button
+            document.getElementById('restart-scenarios').addEventListener('click', function() {
+                // Reset variables
+                totalScore = 0;
+                scenariosCompleted = 0;
+                
+                // Hide results
+                document.querySelector('.scenarios-results').style.display = 'none';
+                
+                // Reset all scenarios
+                document.querySelectorAll('.scenario').forEach(scenario => {
+                    // Remove active class from all options
+                    scenario.querySelectorAll('.option').forEach(opt => {
+                        opt.classList.remove('active');
+                    });
+                    
+                    // Hide feedback section
+                    scenario.querySelector('.scenario-feedback').style.display = 'none';
+                });
+                
+                // Scroll to top
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>

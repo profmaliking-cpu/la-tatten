@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبارات التفاعلية - برنامج الإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="../images/logo.png" alt="شعار برنامج الإقلاع عن التدخين">
+                <h1>برنامج الإقلاع عن التدخين</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                    <li><a href="../index.html#interactive" class="active">التعلم التفاعلي</a></li>
+                    <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                    <li><a href="../login.html" class="btn btn-secondary">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Interactive Header -->
+    <section class="module-header">
+        <div class="container">
+            <h1>الاختبارات التفاعلية</h1>
+            <p>اختبر معلوماتك حول التدخين ومخاطره وطرق الإقلاع عنه</p>
+        </div>
+    </section>
+
+    <!-- Interactive Content -->
+    <section class="interactive-content-section">
+        <div class="container">
+            <div class="intro-text">
+                <p>هذه الاختبارات التفاعلية مصممة لمساعدتك على تقييم معرفتك حول التدخين ومخاطره وطرق الإقلاع عنه. ستجد مجموعة متنوعة من الاختبارات تغطي جميع الوحدات التعليمية في البرنامج. يمكنك إجراء الاختبارات بأي ترتيب، وستحصل على نتيجتك وتغذية راجعة فورية بعد كل اختبار.</p>
+            </div>
+
+            <div class="quizzes-container">
+                <div class="quizzes-tabs">
+                    <div class="tab active" data-tab="basics-quiz">أساسيات التبغ</div>
+                    <div class="tab" data-tab="products-quiz">منتجات التبغ</div>
+                    <div class="tab" data-tab="health-quiz">المخاطر الصحية</div>
+                    <div class="tab" data-tab="quitting-quiz">الإقلاع عن التدخين</div>
+                    <div class="tab" data-tab="myths-quiz">حقائق وخرافات</div>
+                </div>
+
+                <div class="quizzes-content">
+                    <!-- Basics Quiz -->
+                    <div class="tab-content active" id="basics-quiz">
+                        <h2>اختبار أساسيات التبغ</h2>
+                        <p>اختبر معلوماتك الأساسية حول التبغ ومكوناته وتاريخه.</p>
+                        
+                        <div class="quiz-container" id="basics-quiz-container">
+                            <div class="quiz-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 0%"></div>
+                                </div>
+                                <div class="progress-text">السؤال <span class="current-question">1</span> من <span class="total-questions">10</span></div>
+                            </div>
+                            
+                            <div class="quiz-questions">
+                                <!-- Question 1 -->
+                                <div class="question active" data-question="1">
+                                    <h3>ما هو العنصر الرئيسي المسبب للإدمان في التبغ؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q1-option1" name="q1" value="1">
+                                            <label for="q1-option1">القطران</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q1-option2" name="q1" value="2">
+                                            <label for="q1-option2">النيكوتين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q1-option3" name="q1" value="3">
+                                            <label for="q1-option3">أول أكسيد الكربون</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q1-option4" name="q1" value="4">
+                                            <label for="q1-option4">الأمونيا</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>النيكوتين هو المادة الرئيسية المسببة للإدمان في التبغ. يصل النيكوتين إلى الدماغ خلال ثوانٍ من استنشاقه، ويؤثر على مستقبلات الدوبامين، مما يسبب الشعور بالمتعة والراحة، ويؤدي إلى الإدمان.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 2 -->
+                                <div class="question" data-question="2">
+                                    <h3>كم عدد المواد الكيميائية الضارة الموجودة في دخان السجائر تقريباً؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q2-option1" name="q2" value="1">
+                                            <label for="q2-option1">حوالي 100 مادة</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q2-option2" name="q2" value="2">
+                                            <label for="q2-option2">حوالي 500 مادة</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q2-option3" name="q2" value="3">
+                                            <label for="q2-option3">حوالي 1000 مادة</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q2-option4" name="q2" value="4">
+                                            <label for="q2-option4">أكثر من 7000 مادة</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>يحتوي دخان السجائر على أكثر من 7000 مادة كيميائية، منها حوالي 70 مادة على الأقل مسببة للسرطان. تشمل هذه المواد: النيكوتين، القطران، أول أكسيد الكربون، الأمونيا، السيانيد، الزرنيخ، والفورمالديهايد.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 3 -->
+                                <div class="question" data-question="3">
+                                    <h3>متى بدأ استخدام التبغ في العالم؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q3-option1" name="q3" value="1">
+                                            <label for="q3-option1">في القرن العشرين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q3-option2" name="q3" value="2">
+                                            <label for="q3-option2">في العصور الوسطى</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q3-option3" name="q3" value="3">
+                                            <label for="q3-option3">منذ آلاف السنين في الحضارات الأمريكية القديمة</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q3-option4" name="q3" value="4">
+                                            <label for="q3-option4">في عصر النهضة الأوروبية</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>بدأ استخدام التبغ منذ آلاف السنين في الحضارات الأمريكية القديمة، مثل المايا والأزتيك. كان يُستخدم في الطقوس الدينية والعلاجات الطبية. انتشر التبغ في أوروبا بعد رحلات كريستوفر كولومبوس في القرن الخامس عشر.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 4 -->
+                                <div class="question" data-question="4">
+                                    <h3>ما هي المادة السوداء اللزجة التي تترسب في الرئتين نتيجة التدخين؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q4-option1" name="q4" value="1">
+                                            <label for="q4-option1">القطران</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q4-option2" name="q4" value="2">
+                                            <label for="q4-option2">النيكوتين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q4-option3" name="q4" value="3">
+                                            <label for="q4-option3">الكربون</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q4-option4" name="q4" value="4">
+                                            <label for="q4-option4">الأمونيا</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>القطران هو مادة سوداء لزجة تترسب في الرئتين نتيجة التدخين. يحتوي على العديد من المواد المسرطنة، ويسبب تلف الرئتين وتقليل قدرتهما على التنظيف الذاتي، مما يؤدي إلى مشاكل تنفسية مزمنة.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 5 -->
+                                <div class="question" data-question="5">
+                                    <h3>ما هو تأثير أول أكسيد الكربون الموجود في دخان السجائر على الجسم؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q5-option1" name="q5" value="1">
+                                            <label for="q5-option1">يسبب تسوس الأسنان</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q5-option2" name="q5" value="2">
+                                            <label for="q5-option2">يسبب الإدمان</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q5-option3" name="q5" value="3">
+                                            <label for="q5-option3">يقلل من قدرة الدم على حمل الأكسجين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q5-option4" name="q5" value="4">
+                                            <label for="q5-option4">يسبب اصفرار الأصابع</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>أول أكسيد الكربون هو غاز سام يرتبط بخلايا الدم الحمراء بدلاً من الأكسجين، مما يقلل من قدرة الدم على حمل الأكسجين إلى أعضاء الجسم المختلفة. هذا يؤدي إلى نقص الأكسجين في الجسم، ويزيد من خطر الإصابة بأمراض القلب والأوعية الدموية.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 6 -->
+                                <div class="question" data-question="6">
+                                    <h3>ما هي نسبة الوفيات العالمية التي يسببها التدخين سنوياً؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q6-option1" name="q6" value="1">
+                                            <label for="q6-option1">حوالي 1 مليون شخص</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q6-option2" name="q6" value="2">
+                                            <label for="q6-option2">حوالي 3 مليون شخص</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q6-option3" name="q6" value="3">
+                                            <label for="q6-option3">حوالي 5 مليون شخص</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q6-option4" name="q6" value="4">
+                                            <label for="q6-option4">أكثر من 8 مليون شخص</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>وفقاً لمنظمة الصحة العالمية، يتسبب التدخين في وفاة أكثر من 8 ملايين شخص سنوياً حول العالم. منهم حوالي 7 ملايين بسبب التدخين المباشر، وحوالي 1.2 مليون بسبب التدخين السلبي (التعرض لدخان الآخرين).</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 7 -->
+                                <div class="question" data-question="7">
+                                    <h3>ما هي المادة التي تضاف إلى السجائر لزيادة سرعة امتصاص النيكوتين؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q7-option1" name="q7" value="1">
+                                            <label for="q7-option1">الأمونيا</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q7-option2" name="q7" value="2">
+                                            <label for="q7-option2">الكافيين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q7-option3" name="q7" value="3">
+                                            <label for="q7-option3">السكر</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q7-option4" name="q7" value="4">
+                                            <label for="q7-option4">الكحول</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>تضاف الأمونيا إلى السجائر لزيادة سرعة امتصاص النيكوتين في الجسم. تعمل الأمونيا على رفع درجة الحموضة (pH) في الدخان، مما يجعل النيكوتين في شكل "حر" يمتص بسرعة أكبر في مجرى الدم، ويصل إلى الدماغ بشكل أسرع.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 8 -->
+                                <div class="question" data-question="8">
+                                    <h3>ما هو التدخين السلبي؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q8-option1" name="q8" value="1">
+                                            <label for="q8-option1">التدخين بشكل متقطع وليس يومياً</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q8-option2" name="q8" value="2">
+                                            <label for="q8-option2">التدخين دون استنشاق الدخان إلى الرئتين</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q8-option3" name="q8" value="3">
+                                            <label for="q8-option3">استنشاق دخان سجائر الآخرين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q8-option4" name="q8" value="4">
+                                            <label for="q8-option4">التدخين أثناء النوم</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>التدخين السلبي هو استنشاق دخان سجائر الآخرين، ويُعرف أيضاً بالتدخين القسري أو التعرض للدخان البيئي. يحتوي هذا الدخان على نفس المواد السامة الموجودة في الدخان الذي يستنشقه المدخن، ويسبب العديد من المشاكل الصحية للأشخاص غير المدخنين، خاصة الأطفال وكبار السن.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 9 -->
+                                <div class="question" data-question="9">
+                                    <h3>ما هي نسبة النيكوتين التي تصل إلى الدماغ عند استنشاق دخان السجائر؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q9-option1" name="q9" value="1">
+                                            <label for="q9-option1">100% من النيكوتين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q9-option2" name="q9" value="2">
+                                            <label for="q9-option2">حوالي 50% من النيكوتين</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q9-option3" name="q9" value="3">
+                                            <label for="q9-option3">حوالي 30% من النيكوتين</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q9-option4" name="q9" value="4">
+                                            <label for="q9-option4">حوالي 25% من النيكوتين</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>عند استنشاق دخان السجائر، يصل حوالي 25% فقط من النيكوتين إلى الدماغ. يتم حرق جزء كبير من النيكوتين أثناء احتراق السيجارة، ويتم إخراج جزء آخر مع الزفير، ويتم امتصاص الباقي في أنسجة الجسم المختلفة.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Question 10 -->
+                                <div class="question" data-question="10">
+                                    <h3>ما هو معدل انتشار التدخين في المملكة العربية السعودية؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q10-option1" name="q10" value="1">
+                                            <label for="q10-option1">أقل من 5% من السكان</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q10-option2" name="q10" value="2">
+                                            <label for="q10-option2">حوالي 10% من السكان</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="q10-option3" name="q10" value="3">
+                                            <label for="q10-option3">حوالي 20% من السكان</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="q10-option4" name="q10" value="4">
+                                            <label for="q10-option4">أكثر من 30% من السكان</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>وفقاً لآخر الإحصائيات، يبلغ معدل انتشار التدخين في المملكة العربية السعودية حوالي 20% من السكان. وتشير الدراسات إلى أن نسبة المدخنين بين الشباب في تزايد، خاصة مع انتشار منتجات التبغ الجديدة مثل السجائر الإلكترونية والشيشة.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="quiz-navigation">
+                                <button type="button" class="btn btn-secondary" id="prev-question" disabled>السؤال السابق</button>
+                                <button type="button" class="btn btn-primary" id="next-question">السؤال التالي</button>
+                                <button type="button" class="btn btn-primary" id="submit-quiz" style="display: none;">إنهاء الاختبار</button>
+                            </div>
+                            
+                            <div class="quiz-results" style="display: none;">
+                                <h3>نتيجة الاختبار</h3>
+                                <div class="result-score">
+                                    <div class="score">0</div>
+                                    <div class="score-label">من 10</div>
+                                </div>
+                                <div class="result-message"></div>
+                                <div class="result-actions">
+                                    <button type="button" class="btn btn-primary" id="restart-quiz">إعادة الاختبار</button>
+                                    <button type="button" class="btn btn-secondary" id="review-answers">مراجعة الإجابات</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Products Quiz -->
+                    <div class="tab-content" id="products-quiz">
+                        <h2>اختبار منتجات التبغ</h2>
+                        <p>اختبر معلوماتك حول أنواع منتجات التبغ المختلفة ومخاطرها.</p>
+                        
+                        <div class="quiz-container" id="products-quiz-container">
+                            <div class="quiz-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 0%"></div>
+                                </div>
+                                <div class="progress-text">السؤال <span class="current-question">1</span> من <span class="total-questions">10</span></div>
+                            </div>
+                            
+                            <div class="quiz-questions">
+                                <!-- Question 1 -->
+                                <div class="question active" data-question="1">
+                                    <h3>أي من منتجات التبغ التالية يحتوي على أعلى نسبة من النيكوتين؟</h3>
+                                    <div class="options">
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="pq1-option1" name="pq1" value="1">
+                                            <label for="pq1-option1">السجائر العادية</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="pq1-option2" name="pq1" value="2">
+                                            <label for="pq1-option2">السيجار</label>
+                                        </div>
+                                        <div class="option" data-correct="true">
+                                            <input type="radio" id="pq1-option3" name="pq1" value="3">
+                                            <label for="pq1-option3">التبغ غير المدخن (الشمة)</label>
+                                        </div>
+                                        <div class="option" data-correct="false">
+                                            <input type="radio" id="pq1-option4" name="pq1" value="4">
+                                            <label for="pq1-option4">الشيشة</label>
+                                        </div>
+                                    </div>
+                                    <div class="explanation">
+                                        <p>التبغ غير المدخن (الشمة) يحتوي على أعلى نسبة من النيكوتين مقارنة بمنتجات التبغ الأخرى. يمكن أن تحتوي الشمة على ما يصل إلى 5 أضعاف كمية النيكوتين الموجودة في السجائر العادية، مما يجعلها أكثر إدماناً.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- More questions for products quiz -->
+                                <!-- ... -->
+                            </div>
+                            
+                            <div class="quiz-navigation">
+                                <button type="button" class="btn btn-secondary" id="prev-question-products" disabled>السؤال السابق</button>
+                                <button type="button" class="btn btn-primary" id="next-question-products">السؤال التالي</button>
+                                <button type="button" class="btn btn-primary" id="submit-quiz-products" style="display: none;">إنهاء الاختبار</button>
+                            </div>
+                            
+                            <div class="quiz-results" style="display: none;">
+                                <h3>نتيجة الاختبار</h3>
+                                <div class="result-score">
+                                    <div class="score">0</div>
+                                    <div class="score-label">من 10</div>
+                                </div>
+                                <div class="result-message"></div>
+                                <div class="result-actions">
+                                    <button type="button" class="btn btn-primary" id="restart-quiz-products">إعادة الاختبار</button>
+                                    <button type="button" class="btn btn-secondary" id="review-answers-products">مراجعة الإجابات</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Health Quiz -->
+                    <div class="tab-content" id="health-quiz">
+                        <h2>اختبار المخاطر الصحية</h2>
+                        <p>اختبر معلوماتك حول المخاطر الصحية للتدخين وتأثيره على أجهزة الجسم المختلفة.</p>
+                        
+                        <!-- Similar structure to other quizzes -->
+                    </div>
+
+                    <!-- Quitting Quiz -->
+                    <div class="tab-content" id="quitting-quiz">
+                        <h2>اختبار الإقلاع عن التدخين</h2>
+                        <p>اختبر معلوماتك حول طرق الإقلاع عن التدخين والتغلب على أعراض الانسحاب.</p>
+                        
+                        <!-- Similar structure to other quizzes -->
+                    </div>
+
+                    <!-- Myths Quiz -->
+                    <div class="tab-content" id="myths-quiz">
+                        <h2>اختبار حقائق وخرافات</h2>
+                        <p>اختبر معلوماتك حول الحقائق والخرافات الشائعة المتعلقة بالتدخين.</p>
+                        
+                        <!-- Similar structure to other quizzes -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-badges">
+                <h2>شارات الإنجاز</h2>
+                <p>احصل على شارات الإنجاز عند إكمال الاختبارات بنجاح. يمكنك مشاركة هذه الشارات على وسائل التواصل الاجتماعي.</p>
+                
+                <div class="badges-grid">
+                    <div class="badge">
+                        <div class="badge-icon locked">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h3>خبير أساسيات التبغ</h3>
+                            <p>أكمل اختبار أساسيات التبغ بنتيجة 8/10 أو أعلى</p>
+                        </div>
+                    </div>
+                    
+                    <div class="badge">
+                        <div class="badge-icon locked">
+                            <i class="fas fa-smoking-ban"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h3>خبير منتجات التبغ</h3>
+                            <p>أكمل اختبار منتجات التبغ بنتيجة 8/10 أو أعلى</p>
+                        </div>
+                    </div>
+                    
+                    <div class="badge">
+                        <div class="badge-icon locked">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h3>خبير المخاطر الصحية</h3>
+                            <p>أكمل اختبار المخاطر الصحية بنتيجة 8/10 أو أعلى</p>
+                        </div>
+                    </div>
+                    
+                    <div class="badge">
+                        <div class="badge-icon locked">
+                            <i class="fas fa-hand-peace"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h3>خبير الإقلاع عن التدخين</h3>
+                            <p>أكمل اختبار الإقلاع عن التدخين بنتيجة 8/10 أو أعلى</p>
+                        </div>
+                    </div>
+                    
+                    <div class="badge">
+                        <div class="badge-icon locked">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h3>كاشف الخرافات</h3>
+                            <p>أكمل اختبار حقائق وخرافات بنتيجة 8/10 أو أعلى</p>
+                        </div>
+                    </div>
+                    
+                    <div class="badge">
+                        <div class="badge-icon locked">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h3>خبير التبغ الشامل</h3>
+                            <p>أكمل جميع الاختبارات بنتيجة 8/10 أو أعلى</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">
+                        <img src="../images/logo-white.png" alt="شعار برنامج الإقلاع عن التدخين">
+                    </div>
+                    <p>برنامج الإقلاع عن التدخين هو مبادرة من قسم العلاج التنفسي بجامعة الملك عبدالعزيز، يهدف إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>روابط سريعة</h3>
+                        <ul>
+                            <li><a href="../index.html#features">مميزات البرنامج</a></li>
+                            <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                            <li><a href="../index.html#interactive">التعلم التفاعلي</a></li>
+                            <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                            <li><a href="../about.html">عن البرنامج</a></li>
+                            <li><a href="../contact.html">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>الوحدات التعليمية</h3>
+                        <ul>
+                            <li><a href="../modules/basics.html">أساسيات التبغ</a></li>
+                            <li><a href="../modules/products.html">أنواع منتجات التبغ</a></li>
+                            <li><a href="../modules/nicotine.html">النيكوتين والمخاطر الصحية</a></li>
+                            <li><a href="../modules/strategies.html">استراتيجيات الإقلاع</a></li>
+                            <li><a href="../modules/policy.html">سياسة الجامعة بشأن التبغ</a></li>
+                            <li><a href="../modules/benefits.html">فوائد الإقلاع</a></li>
+                            <li><a href="../modules/clinics.html">عيادات الدعم</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>تواصل معنا</h3>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> قسم العلاج التنفسي، كلية العلوم الطبية التطبيقية، جامعة الملك عبدالعزيز، جدة</li>
+                            <li><i class="fas fa-phone"></i> 966-12-xxxxxxx</li>
+                            <li><i class="fas fa-envelope"></i> smokingcessation@kau.edu.sa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2025 برنامج الإقلاع عن التدخين - جامعة الملك عبدالعزيز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Tab navigation
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Remove active class from all tabs
+                    document.querySelectorAll('.tab').forEach(t => {
+                        t.classList.remove('active');
+                    });
+                    
+                    // Add active class to clicked tab
+                    this.classList.add('active');
+                    
+                    // Hide all tab content
+                    document.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Show corresponding tab content
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Quiz functionality for basics quiz
+            const basicsQuiz = {
+                currentQuestion: 1,
+                totalQuestions: 10,
+                answers: {},
+                score: 0,
+                
+                init: function() {
+                    this.updateProgress();
+                    this.setupNavigation();
+                },
+                
+                updateProgress: function() {
+                    const progressBar = document.querySelector('#basics-quiz-container .progress');
+                    const progressText = document.querySelector('#basics-quiz-container .current-question');
+                    const progressPercentage = (this.currentQuestion / this.totalQuestions) * 100;
+                    
+                    progressBar.style.width = `${progressPercentage}%`;
+                    progressText.textContent = this.currentQuestion;
+                },
+                
+                setupNavigation: function() {
+                    const prevButton = document.getElementById('prev-question');
+                    const nextButton = document.getElementById('next-question');
+                    const submitButton = document.getElementById('submit-quiz');
+                    
+                    prevButton.addEventListener('click', () => {
+                        this.navigateToQuestion(this.currentQuestion - 1);
+                    });
+                    
+                    nextButton.addEventListener('click', () => {
+                        this.navigateToQuestion(this.currentQuestion + 1);
+                    });
+                    
+                    submitButton.addEventListener('click', () => {
+                        this.submitQuiz();
+                    });
+                    
+                    document.getElementById('restart-quiz').addEventListener('click', () => {
+                        this.restartQuiz();
+                    });
+                    
+                    document.getElementById('review-answers').addEventListener('click', () => {
+                        this.reviewAnswers();
+                    });
+                    
+                    // Add event listeners to all radio buttons
+                    document.querySelectorAll('#basics-quiz-container .question input[type="radio"]').forEach(radio => {
+                        radio.addEventListener('change', (e) => {
+                            const questionNumber = parseInt(e.target.name.replace('q', ''));
+                            const answerValue = e.target.value;
+                            this.answers[questionNumber] = answerValue;
+                        });
+                    });
+                },
+                
+                navigateToQuestion: function(questionNumber) {
+                    // Hide current question
+                    document.querySelector(`#basics-quiz-container .question[data-question="${this.currentQuestion}"]`).classList.remove('active');
+                    
+                    // Show new question
+                    this.currentQuestion = questionNumber;
+                    document.querySelector(`#basics-quiz-container .question[data-question="${this.currentQuestion}"]`).classList.add('active');
+                    
+                    // Update progress
+                    this.updateProgress();
+                    
+                    // Update navigation buttons
+                    const prevButton = document.getElementById('prev-question');
+                    const nextButton = document.getElementById('next-question');
+                    const submitButton = document.getElementById('submit-quiz');
+                    
+                    if (this.currentQuestion === 1) {
+                        prevButton.disabled = true;
+                    } else {
+                        prevButton.disabled = false;
+                    }
+                    
+                    if (this.currentQuestion === this.totalQuestions) {
+                        nextButton.style.display = 'none';
+                        submitButton.style.display = 'inline-block';
+                    } else {
+                        nextButton.style.display = 'inline-block';
+                        submitButton.style.display = 'none';
+                    }
+                },
+                
+                submitQuiz: function() {
+                    // Calculate score
+                    this.score = 0;
+                    
+                    for (let i = 1; i <= this.totalQuestions; i++) {
+                        const question = document.querySelector(`#basics-quiz-container .question[data-question="${i}"]`);
+                        const correctOption = question.querySelector('.option[data-correct="true"]');
+                        const correctValue = correctOption.querySelector('input').value;
+                        
+                        if (this.answers[i] === correctValue) {
+                            this.score++;
+                        }
+                    }
+                    
+                    // Show results
+                    document.querySelector('#basics-quiz-container .quiz-questions').style.display = 'none';
+                    document.querySelector('#basics-quiz-container .quiz-navigation').style.display = 'none';
+                    
+                    const resultsSection = document.querySelector('#basics-quiz-container .quiz-results');
+                    resultsSection.style.display = 'block';
+                    
+                    resultsSection.querySelector('.score').textContent = this.score;
+                    
+                    // Update result message
+                    const resultMessage = resultsSection.querySelector('.result-message');
+                    if (this.score >= 8) {
+                        resultMessage.textContent = 'ممتاز! لديك معرفة جيدة بأساسيات التبغ. استمر في التعلم!';
+                        resultMessage.className = 'result-message excellent';
+                        
+                        // Unlock badge
+                        document.querySelector('.badge:nth-child(1) .badge-icon').classList.remove('locked');
+                    } else if (this.score >= 6) {
+                        resultMessage.textContent = 'جيد! لديك معرفة جيدة بأساسيات التبغ، لكن هناك مجال للتحسين.';
+                        resultMessage.className = 'result-message good';
+                    } else {
+                        resultMessage.textContent = 'تحتاج إلى مزيد من التعلم حول أساسيات التبغ. راجع وحدة أساسيات التبغ وحاول مرة أخرى.';
+                        resultMessage.className = 'result-message needs-improvement';
+                    }
+                },
+                
+                restartQuiz: function() {
+                    // Reset answers and score
+                    this.answers = {};
+                    this.score = 0;
+                    
+                    // Reset radio buttons
+                    document.querySelectorAll('#basics-quiz-container .question input[type="radio"]').forEach(radio => {
+                        radio.checked = false;
+                    });
+                    
+                    // Hide results
+                    document.querySelector('#basics-quiz-container .quiz-results').style.display = 'none';
+                    
+                    // Show questions and navigation
+                    document.querySelector('#basics-quiz-container .quiz-questions').style.display = 'block';
+                    document.querySelector('#basics-quiz-container .quiz-navigation').style.display = 'block';
+                    
+                    // Navigate to first question
+                    this.navigateToQuestion(1);
+                },
+                
+                reviewAnswers: function() {
+                    // Show questions and navigation
+                    document.querySelector('#basics-quiz-container .quiz-questions').style.display = 'block';
+                    document.querySelector('#basics-quiz-container .quiz-navigation').style.display = 'block';
+                    
+                    // Hide results
+                    document.querySelector('#basics-quiz-container .quiz-results').style.display = 'none';
+                    
+                    // Show explanations for all questions
+                    document.querySelectorAll('#basics-quiz-container .explanation').forEach(explanation => {
+                        explanation.style.display = 'block';
+                    });
+                    
+                    // Highlight correct and incorrect answers
+                    for (let i = 1; i <= this.totalQuestions; i++) {
+                        const question = document.querySelector(`#basics-quiz-container .question[data-question="${i}"]`);
+                        const options = question.querySelectorAll('.option');
+                        
+                        options.forEach(option => {
+                            const input = option.querySelector('input');
+                            const isCorrect = option.getAttribute('data-correct') === 'true';
+                            const isSelected = input.value === this.answers[i];
+                            
+                            if (isCorrect) {
+                                option.classList.add('correct');
+                            } else if (isSelected) {
+                                option.classList.add('incorrect');
+                            }
+                            
+                            // Disable inputs
+                            input.disabled = true;
+                        });
+                    }
+                    
+                    // Navigate to first question
+                    this.navigateToQuestion(1);
+                    
+                    // Update navigation buttons
+                    document.getElementById('prev-question').style.display = 'inline-block';
+                    document.getElementById('next-question').style.display = 'inline-block';
+                    document.getElementById('submit-quiz').style.display = 'none';
+                }
+            };
+            
+            // Initialize basics quiz
+            basicsQuiz.init();
+            
+            // Similar initialization for other quizzes
+            // ...
+        });
+    </script>
+</body>
+</html>

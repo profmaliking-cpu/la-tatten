@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحديد الأهداف وتتبع التقدم - برنامج الإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="../images/logo.png" alt="شعار برنامج الإقلاع عن التدخين">
+                <h1>برنامج الإقلاع عن التدخين</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                    <li><a href="../index.html#interactive" class="active">التعلم التفاعلي</a></li>
+                    <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                    <li><a href="../login.html" class="btn btn-secondary">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Interactive Header -->
+    <section class="module-header">
+        <div class="container">
+            <h1>تحديد الأهداف وتتبع التقدم</h1>
+            <p>حدد أهدافك الشخصية للإقلاع عن التدخين وتتبع تقدمك يوماً بيوم</p>
+        </div>
+    </section>
+
+    <!-- Interactive Content -->
+    <section class="interactive-content-section">
+        <div class="container">
+            <div class="intro-text">
+                <p>تحديد أهداف واضحة وواقعية يزيد من فرص نجاحك في الإقلاع عن التدخين. هذه الأداة ستساعدك على وضع خطة شخصية للإقلاع، وتحديد أهدافك، وتتبع تقدمك يوماً بيوم. يمكنك حفظ خطتك وطباعتها، ومشاركتها مع المرشد الأكاديمي أو فريق عيادة الإقلاع عن التدخين.</p>
+            </div>
+
+            <div class="goals-container">
+                <div class="goals-tabs">
+                    <div class="tab active" data-tab="personal-info">المعلومات الشخصية</div>
+                    <div class="tab" data-tab="smoking-assessment">تقييم التدخين</div>
+                    <div class="tab" data-tab="quit-plan">خطة الإقلاع</div>
+                    <div class="tab" data-tab="goals-setting">تحديد الأهداف</div>
+                    <div class="tab" data-tab="progress-tracker">تتبع التقدم</div>
+                </div>
+
+                <div class="goals-content">
+                    <!-- Personal Information -->
+                    <div class="tab-content active" id="personal-info">
+                        <h2>المعلومات الشخصية</h2>
+                        <p>هذه المعلومات ستساعدنا في تخصيص خطة الإقلاع المناسبة لك. جميع المعلومات سرية ولن تُشارك مع أي جهة خارجية.</p>
+                        
+                        <form id="personal-info-form">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل</label>
+                                <input type="text" id="name" name="name" placeholder="أدخل اسمك الكامل">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="age">العمر</label>
+                                <input type="number" id="age" name="age" min="18" max="100" placeholder="أدخل عمرك">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="gender">الجنس</label>
+                                <select id="gender" name="gender">
+                                    <option value="">اختر</option>
+                                    <option value="male">ذكر</option>
+                                    <option value="female">أنثى</option>
+                                    <option value="other">أفضل عدم التحديد</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="student-id">الرقم الجامعي (اختياري)</label>
+                                <input type="text" id="student-id" name="student-id" placeholder="أدخل رقمك الجامعي">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" placeholder="أدخل بريدك الإلكتروني">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف</label>
+                                <input type="tel" id="phone" name="phone" placeholder="أدخل رقم هاتفك">
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-primary next-tab" data-next="smoking-assessment">التالي</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Smoking Assessment -->
+                    <div class="tab-content" id="smoking-assessment">
+                        <h2>تقييم التدخين</h2>
+                        <p>هذه الأسئلة ستساعدنا في تقييم مستوى اعتمادك على النيكوتين وفهم عاداتك التدخينية.</p>
+                        
+                        <form id="smoking-assessment-form">
+                            <div class="form-group">
+                                <label for="smoking-years">منذ متى وأنت تدخن؟</label>
+                                <select id="smoking-years" name="smoking-years">
+                                    <option value="">اختر</option>
+                                    <option value="less-than-1">أقل من سنة</option>
+                                    <option value="1-3">1-3 سنوات</option>
+                                    <option value="4-6">4-6 سنوات</option>
+                                    <option value="7-10">7-10 سنوات</option>
+                                    <option value="more-than-10">أكثر من 10 سنوات</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cigarettes-per-day">كم سيجارة تدخن يومياً؟</label>
+                                <select id="cigarettes-per-day" name="cigarettes-per-day">
+                                    <option value="">اختر</option>
+                                    <option value="1-5">1-5 سجائر</option>
+                                    <option value="6-10">6-10 سجائر</option>
+                                    <option value="11-20">11-20 سيجارة (علبة واحدة)</option>
+                                    <option value="21-40">21-40 سيجارة (علبتان)</option>
+                                    <option value="more-than-40">أكثر من 40 سيجارة</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="first-cigarette">متى تدخن أول سيجارة بعد الاستيقاظ؟</label>
+                                <select id="first-cigarette" name="first-cigarette">
+                                    <option value="">اختر</option>
+                                    <option value="within-5">خلال 5 دقائق</option>
+                                    <option value="6-30">6-30 دقيقة</option>
+                                    <option value="31-60">31-60 دقيقة</option>
+                                    <option value="after-60">بعد أكثر من ساعة</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="difficult-to-refrain">هل تجد صعوبة في الامتناع عن التدخين في الأماكن التي يمنع فيها التدخين؟</label>
+                                <select id="difficult-to-refrain" name="difficult-to-refrain">
+                                    <option value="">اختر</option>
+                                    <option value="yes">نعم</option>
+                                    <option value="no">لا</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="most-difficult">أي سيجارة تجد صعوبة أكبر في التخلي عنها؟</label>
+                                <select id="most-difficult" name="most-difficult">
+                                    <option value="">اختر</option>
+                                    <option value="first-morning">الأولى في الصباح</option>
+                                    <option value="other">أي سيجارة أخرى</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="smoke-when-ill">هل تدخن حتى عندما تكون مريضاً ومضطراً للبقاء في الفراش معظم اليوم؟</label>
+                                <select id="smoke-when-ill" name="smoke-when-ill">
+                                    <option value="">اختر</option>
+                                    <option value="yes">نعم</option>
+                                    <option value="no">لا</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="previous-attempts">كم مرة حاولت الإقلاع عن التدخين سابقاً؟</label>
+                                <select id="previous-attempts" name="previous-attempts">
+                                    <option value="">اختر</option>
+                                    <option value="never">لم أحاول من قبل</option>
+                                    <option value="1-2">1-2 مرات</option>
+                                    <option value="3-5">3-5 مرات</option>
+                                    <option value="more-than-5">أكثر من 5 مرات</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="longest-quit">ما هي أطول فترة استطعت فيها الإقلاع عن التدخين؟</label>
+                                <select id="longest-quit" name="longest-quit">
+                                    <option value="">اختر</option>
+                                    <option value="never">لم أقلع من قبل</option>
+                                    <option value="less-than-week">أقل من أسبوع</option>
+                                    <option value="1-4-weeks">1-4 أسابيع</option>
+                                    <option value="1-6-months">1-6 أشهر</option>
+                                    <option value="more-than-6-months">أكثر من 6 أشهر</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary prev-tab" data-prev="personal-info">السابق</button>
+                                <button type="button" class="btn btn-primary next-tab" data-next="quit-plan">التالي</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Quit Plan -->
+                    <div class="tab-content" id="quit-plan">
+                        <h2>خطة الإقلاع</h2>
+                        <p>حدد خطتك للإقلاع عن التدخين، بما في ذلك تاريخ الإقلاع والطريقة المفضلة.</p>
+                        
+                        <form id="quit-plan-form">
+                            <div class="form-group">
+                                <label for="quit-method">طريقة الإقلاع المفضلة</label>
+                                <select id="quit-method" name="quit-method">
+                                    <option value="">اختر</option>
+                                    <option value="cold-turkey">الإقلاع الفوري (التوقف التام)</option>
+                                    <option value="gradual">الإقلاع التدريجي (تقليل عدد السجائر تدريجياً)</option>
+                                    <option value="with-medication">الإقلاع باستخدام الأدوية المساعدة</option>
+                                    <option value="with-nrt">الإقلاع باستخدام بدائل النيكوتين</option>
+                                    <option value="undecided">لم أقرر بعد</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="quit-date">تاريخ الإقلاع المستهدف</label>
+                                <input type="date" id="quit-date" name="quit-date">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="support-needed">الدعم الذي تحتاجه</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="support-clinic" name="support-needed" value="clinic">
+                                        <label for="support-clinic">عيادة الإقلاع عن التدخين</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="support-counseling" name="support-needed" value="counseling">
+                                        <label for="support-counseling">الاستشارة النفسية</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="support-medication" name="support-needed" value="medication">
+                                        <label for="support-medication">العلاج الدوائي</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="support-group" name="support-needed" value="group">
+                                        <label for="support-group">مجموعات الدعم</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="support-family" name="support-needed" value="family">
+                                        <label for="support-family">دعم العائلة والأصدقاء</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="support-app" name="support-needed" value="app">
+                                        <label for="support-app">تطبيقات الهاتف المحمول</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="triggers">المحفزات الرئيسية للتدخين لديك</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-stress" name="triggers" value="stress">
+                                        <label for="trigger-stress">التوتر والقلق</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-social" name="triggers" value="social">
+                                        <label for="trigger-social">المناسبات الاجتماعية</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-after-meal" name="triggers" value="after-meal">
+                                        <label for="trigger-after-meal">بعد الوجبات</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-coffee" name="triggers" value="coffee">
+                                        <label for="trigger-coffee">مع القهوة أو الشاي</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-boredom" name="triggers" value="boredom">
+                                        <label for="trigger-boredom">الملل وأوقات الفراغ</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-alcohol" name="triggers" value="alcohol">
+                                        <label for="trigger-alcohol">مع المشروبات الكحولية</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-driving" name="triggers" value="driving">
+                                        <label for="trigger-driving">أثناء القيادة</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="trigger-morning" name="triggers" value="morning">
+                                        <label for="trigger-morning">في الصباح بعد الاستيقاظ</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="coping-strategies">استراتيجيات التعامل مع الرغبة الشديدة</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="strategy-breathing" name="coping-strategies" value="breathing">
+                                        <label for="strategy-breathing">تمارين التنفس العميق</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="strategy-water" name="coping-strategies" value="water">
+                                        <label for="strategy-water">شرب الماء</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="strategy-walking" name="coping-strategies" value="walking">
+                                        <label for="strategy-walking">المشي أو ممارسة الرياضة</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="strategy-distraction" name="coping-strategies" value="distraction">
+                                        <label for="strategy-distraction">تشتيت الانتباه (ألعاب، قراءة، إلخ)</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="strategy-gum" name="coping-strategies" value="gum">
+                                        <label for="strategy-gum">مضغ العلكة أو السواك</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="strategy-call" name="coping-strategies" value="call">
+                                        <label for="strategy-call">الاتصال بشخص داعم</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="strategy-reminder" name="coping-strategies" value="reminder">
+                                        <label for="strategy-reminder">قراءة قائمة أسباب الإقلاع</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary prev-tab" data-prev="smoking-assessment">السابق</button>
+                                <button type="button" class="btn btn-primary next-tab" data-next="goals-setting">التالي</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Goals Setting -->
+                    <div class="tab-content" id="goals-setting">
+                        <h2>تحديد الأهداف</h2>
+                        <p>حدد أهدافك الشخصية للإقلاع عن التدخين، سواء كانت قصيرة المدى أو طويلة المدى.</p>
+                        
+                        <form id="goals-setting-form">
+                            <div class="form-group">
+                                <label for="reasons">أسبابك الشخصية للإقلاع عن التدخين</label>
+                                <textarea id="reasons" name="reasons" rows="4" placeholder="اكتب أسبابك الشخصية للإقلاع عن التدخين..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>الأهداف قصيرة المدى (الأسبوع الأول)</label>
+                                <div class="goals-list">
+                                    <div class="goal-item">
+                                        <input type="text" name="short-term-goals[]" placeholder="أدخل هدفاً قصير المدى...">
+                                        <button type="button" class="remove-goal"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-secondary add-goal" data-target="short-term">إضافة هدف آخر</button>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>الأهداف متوسطة المدى (الشهر الأول)</label>
+                                <div class="goals-list">
+                                    <div class="goal-item">
+                                        <input type="text" name="medium-term-goals[]" placeholder="أدخل هدفاً متوسط المدى...">
+                                        <button type="button" class="remove-goal"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-secondary add-goal" data-target="medium-term">إضافة هدف آخر</button>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>الأهداف طويلة المدى (بعد 6 أشهر)</label>
+                                <div class="goals-list">
+                                    <div class="goal-item">
+                                        <input type="text" name="long-term-goals[]" placeholder="أدخل هدفاً طويل المدى...">
+                                        <button type="button" class="remove-goal"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-secondary add-goal" data-target="long-term">إضافة هدف آخر</button>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="rewards">المكافآت التي ستمنحها لنفسك عند تحقيق الأهداف</label>
+                                <div class="rewards-list">
+                                    <div class="reward-item">
+                                        <input type="text" name="rewards[]" placeholder="أدخل مكافأة...">
+                                        <button type="button" class="remove-reward"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-secondary add-reward">إضافة مكافأة أخرى</button>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary prev-tab" data-prev="quit-plan">السابق</button>
+                                <button type="button" class="btn btn-primary next-tab" data-next="progress-tracker">التالي</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Progress Tracker -->
+                    <div class="tab-content" id="progress-tracker">
+                        <h2>تتبع التقدم</h2>
+                        <p>تتبع تقدمك في رحلة الإقلاع عن التدخين يوماً بيوم، وراقب إنجازاتك والتحديات التي تواجهها.</p>
+                        
+                        <div class="progress-summary">
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-calendar-check"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <h3>الأيام الخالية من التدخين</h3>
+                                    <div class="summary-value" id="smoke-free-days">0</div>
+                                </div>
+                            </div>
+                            
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-smoking-ban"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <h3>السجائر التي لم تدخنها</h3>
+                                    <div class="summary-value" id="cigarettes-not-smoked">0</div>
+                                </div>
+                            </div>
+                            
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <h3>المال الذي وفرته</h3>
+                                    <div class="summary-value" id="money-saved">0 ريال</div>
+                                </div>
+                            </div>
+                            
+                            <div class="summary-item">
+                                <div class="summary-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <div class="summary-content">
+                                    <h3>الصحة المستعادة</h3>
+                                    <div class="summary-value" id="health-regained">0%</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-calendar">
+                            <h3>تقويم التقدم</h3>
+                            <div class="calendar-controls">
+                                <button type="button" class="btn btn-secondary" id="prev-month"><i class="fas fa-chevron-right"></i></button>
+                                <div class="current-month" id="current-month">أبريل 2025</div>
+                                <button type="button" class="btn btn-secondary" id="next-month"><i class="fas fa-chevron-left"></i></button>
+                            </div>
+                            <div class="calendar-grid" id="calendar-grid">
+                                <!-- Calendar will be generated by JavaScript -->
+                            </div>
+                        </div>
+                        
+                        <div class="daily-log">
+                            <h3>سجل اليوم</h3>
+                            <div class="log-date">
+                                <label for="log-date">التاريخ:</label>
+                                <input type="date" id="log-date" name="log-date">
+                            </div>
+                            
+                            <div class="log-status">
+                                <label>حالة اليوم:</label>
+                                <div class="radio-group">
+                                    <div class="radio-item">
+                                        <input type="radio" id="status-smoke-free" name="day-status" value="smoke-free">
+                                        <label for="status-smoke-free">خالٍ من التدخين</label>
+                                    </div>
+                                    <div class="radio-item">
+                                        <input type="radio" id="status-smoked" name="day-status" value="smoked">
+                                        <label for="status-smoked">دخنت</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="log-smoked" style="display: none;">
+                                <div class="form-group">
+                                    <label for="cigarettes-smoked">عدد السجائر:</label>
+                                    <input type="number" id="cigarettes-smoked" name="cigarettes-smoked" min="1" max="100">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="smoking-trigger">سبب التدخين:</label>
+                                    <select id="smoking-trigger" name="smoking-trigger">
+                                        <option value="">اختر</option>
+                                        <option value="stress">التوتر والقلق</option>
+                                        <option value="social">مناسبة اجتماعية</option>
+                                        <option value="craving">رغبة شديدة</option>
+                                        <option value="habit">عادة</option>
+                                        <option value="alcohol">مع المشروبات الكحولية</option>
+                                        <option value="other">أخرى</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="mood">المزاج:</label>
+                                <select id="mood" name="mood">
+                                    <option value="">اختر</option>
+                                    <option value="happy">سعيد</option>
+                                    <option value="calm">هادئ</option>
+                                    <option value="stressed">متوتر</option>
+                                    <option value="anxious">قلق</option>
+                                    <option value="angry">غاضب</option>
+                                    <option value="sad">حزين</option>
+                                    <option value="tired">متعب</option>
+                                    <option value="energetic">نشيط</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="withdrawal-symptoms">أعراض الانسحاب:</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-craving" name="withdrawal-symptoms" value="craving">
+                                        <label for="symptom-craving">رغبة شديدة في التدخين</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-irritability" name="withdrawal-symptoms" value="irritability">
+                                        <label for="symptom-irritability">تهيج وعصبية</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-anxiety" name="withdrawal-symptoms" value="anxiety">
+                                        <label for="symptom-anxiety">قلق</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-difficulty-concentrating" name="withdrawal-symptoms" value="difficulty-concentrating">
+                                        <label for="symptom-difficulty-concentrating">صعوبة في التركيز</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-increased-appetite" name="withdrawal-symptoms" value="increased-appetite">
+                                        <label for="symptom-increased-appetite">زيادة الشهية</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-insomnia" name="withdrawal-symptoms" value="insomnia">
+                                        <label for="symptom-insomnia">أرق</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-headache" name="withdrawal-symptoms" value="headache">
+                                        <label for="symptom-headache">صداع</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="symptom-none" name="withdrawal-symptoms" value="none">
+                                        <label for="symptom-none">لا توجد أعراض</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="coping-methods">طرق التعامل مع الرغبة الشديدة:</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="coping-breathing" name="coping-methods" value="breathing">
+                                        <label for="coping-breathing">تمارين التنفس</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="coping-water" name="coping-methods" value="water">
+                                        <label for="coping-water">شرب الماء</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="coping-exercise" name="coping-methods" value="exercise">
+                                        <label for="coping-exercise">ممارسة الرياضة</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="coping-distraction" name="coping-methods" value="distraction">
+                                        <label for="coping-distraction">تشتيت الانتباه</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="coping-support" name="coping-methods" value="support">
+                                        <label for="coping-support">التحدث مع شخص داعم</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="coping-nrt" name="coping-methods" value="nrt">
+                                        <label for="coping-nrt">استخدام بدائل النيكوتين</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="coping-none" name="coping-methods" value="none">
+                                        <label for="coping-none">لم أستخدم أي طريقة</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="notes">ملاحظات:</label>
+                                <textarea id="notes" name="notes" rows="3" placeholder="أي ملاحظات أو أفكار إضافية..."></textarea>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-primary" id="save-log">حفظ</button>
+                            </div>
+                        </div>
+                        
+                        <div class="progress-actions">
+                            <button type="button" class="btn btn-secondary prev-tab" data-prev="goals-setting">السابق</button>
+                            <button type="button" class="btn btn-primary" id="save-plan">حفظ الخطة</button>
+                            <button type="button" class="btn btn-secondary" id="print-plan">طباعة</button>
+                            <button type="button" class="btn btn-secondary" id="share-plan">مشاركة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="health-benefits">
+                <h2>الفوائد الصحية للإقلاع عن التدخين</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>بعد 20 دقيقة</h3>
+                            <p>ينخفض معدل ضربات القلب وضغط الدم.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-calendar-day"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>بعد 12 ساعة</h3>
+                            <p>ينخفض مستوى أول أكسيد الكربون في الدم إلى المستويات الطبيعية.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-calendar-week"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>بعد 2-12 أسبوع</h3>
+                            <p>تتحسن الدورة الدموية وتزداد وظائف الرئة.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>بعد 1-9 أشهر</h3>
+                            <p>تقل السعال وضيق التنفس، وتستعيد الرئتان قدرتهما على التنظيف الذاتي.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>بعد سنة واحدة</h3>
+                            <p>ينخفض خطر الإصابة بأمراض القلب التاجية إلى النصف مقارنة بالمدخن.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">
+                            <i class="fas fa-calendar-plus"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>بعد 5-15 سنة</h3>
+                            <p>ينخفض خطر الإصابة بالسكتة الدماغية إلى مستوى غير المدخن.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">
+                        <img src="../images/logo-white.png" alt="شعار برنامج الإقلاع عن التدخين">
+                    </div>
+                    <p>برنامج الإقلاع عن التدخين هو مبادرة من قسم العلاج التنفسي بجامعة الملك عبدالعزيز، يهدف إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>روابط سريعة</h3>
+                        <ul>
+                            <li><a href="../index.html#features">مميزات البرنامج</a></li>
+                            <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                            <li><a href="../index.html#interactive">التعلم التفاعلي</a></li>
+                            <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                            <li><a href="../about.html">عن البرنامج</a></li>
+                            <li><a href="../contact.html">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>الوحدات التعليمية</h3>
+                        <ul>
+                            <li><a href="../modules/basics.html">أساسيات التبغ</a></li>
+                            <li><a href="../modules/products.html">أنواع منتجات التبغ</a></li>
+                            <li><a href="../modules/nicotine.html">النيكوتين والمخاطر الصحية</a></li>
+                            <li><a href="../modules/strategies.html">استراتيجيات الإقلاع</a></li>
+                            <li><a href="../modules/policy.html">سياسة الجامعة بشأن التبغ</a></li>
+                            <li><a href="../modules/benefits.html">فوائد الإقلاع</a></li>
+                            <li><a href="../modules/clinics.html">عيادات الدعم</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>تواصل معنا</h3>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> قسم العلاج التنفسي، كلية العلوم الطبية التطبيقية، جامعة الملك عبدالعزيز، جدة</li>
+                            <li><i class="fas fa-phone"></i> 966-12-xxxxxxx</li>
+                            <li><i class="fas fa-envelope"></i> smokingcessation@kau.edu.sa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2025 برنامج الإقلاع عن التدخين - جامعة الملك عبدالعزيز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Tab navigation
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Remove active class from all tabs
+                    document.querySelectorAll('.tab').forEach(t => {
+                        t.classList.remove('active');
+                    });
+                    
+                    // Add active class to clicked tab
+                    this.classList.add('active');
+                    
+                    // Hide all tab content
+                    document.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Show corresponding tab content
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Next tab buttons
+            document.querySelectorAll('.next-tab').forEach(button => {
+                button.addEventListener('click', function() {
+                    const nextTabId = this.getAttribute('data-next');
+                    
+                    // Remove active class from all tabs and tab content
+                    document.querySelectorAll('.tab').forEach(tab => {
+                        tab.classList.remove('active');
+                    });
+                    
+                    document.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Add active class to next tab and tab content
+                    document.querySelector(`.tab[data-tab="${nextTabId}"]`).classList.add('active');
+                    document.getElementById(nextTabId).classList.add('active');
+                });
+            });
+            
+            // Previous tab buttons
+            document.querySelectorAll('.prev-tab').forEach(button => {
+                button.addEventListener('click', function() {
+                    const prevTabId = this.getAttribute('data-prev');
+                    
+                    // Remove active class from all tabs and tab content
+                    document.querySelectorAll('.tab').forEach(tab => {
+                        tab.classList.remove('active');
+                    });
+                    
+                    document.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Add active class to previous tab and tab content
+                    document.querySelector(`.tab[data-tab="${prevTabId}"]`).classList.add('active');
+                    document.getElementById(prevTabId).classList.add('active');
+                });
+            });
+            
+            // Add goal buttons
+            document.querySelectorAll('.add-goal').forEach(button => {
+                button.addEventListener('click', function() {
+                    const target = this.getAttribute('data-target');
+                    const goalsList = this.previousElementSibling;
+                    
+                    const goalItem = document.createElement('div');
+                    goalItem.className = 'goal-item';
+                    
+                    const input = document.createElement('input');
+                    input.type = 'text';
+                    input.name = `${target}-goals[]`;
+                    input.placeholder = 'أدخل هدفاً...';
+                    
+                    const removeButton = document.createElement('button');
+                    removeButton.type = 'button';
+                    removeButton.className = 'remove-goal';
+                    removeButton.innerHTML = '<i class="fas fa-times"></i>';
+                    
+                    goalItem.appendChild(input);
+                    goalItem.appendChild(removeButton);
+                    goalsList.appendChild(goalItem);
+                    
+                    // Add event listener to the new remove button
+                    removeButton.addEventListener('click', function() {
+                        this.parentElement.remove();
+                    });
+                });
+            });
+            
+            // Remove goal buttons
+            document.querySelectorAll('.remove-goal').forEach(button => {
+                button.addEventListener('click', function() {
+                    this.parentElement.remove();
+                });
+            });
+            
+            // Add reward button
+            document.querySelector('.add-reward').addEventListener('click', function() {
+                const rewardsList = this.previousElementSibling;
+                
+                const rewardItem = document.createElement('div');
+                rewardItem.className = 'reward-item';
+                
+                const input = document.createElement('input');
+                input.type = 'text';
+                input.name = 'rewards[]';
+                input.placeholder = 'أدخل مكافأة...';
+                
+                const removeButton = document.createElement('button');
+                removeButton.type = 'button';
+                removeButton.className = 'remove-reward';
+                removeButton.innerHTML = '<i class="fas fa-times"></i>';
+                
+                rewardItem.appendChild(input);
+                rewardItem.appendChild(removeButton);
+                rewardsList.appendChild(rewardItem);
+                
+                // Add event listener to the new remove button
+                removeButton.addEventListener('click', function() {
+                    this.parentElement.remove();
+                });
+            });
+            
+            // Remove reward buttons
+            document.querySelectorAll('.remove-reward').forEach(button => {
+                button.addEventListener('click', function() {
+                    this.parentElement.remove();
+                });
+            });
+            
+            // Show/hide smoked section based on day status
+            document.querySelectorAll('input[name="day-status"]').forEach(radio => {
+                radio.addEventListener('change', function() {
+                    const smokedSection = document.querySelector('.log-smoked');
+                    if (this.value === 'smoked') {
+                        smokedSection.style.display = 'block';
+                    } else {
+                        smokedSection.style.display = 'none';
+                    }
+                });
+            });
+            
+            // Calendar generation
+            function generateCalendar(year, month) {
+                const calendarGrid = document.getElementById('calendar-grid');
+                calendarGrid.innerHTML = '';
+                
+                // Create day headers
+                const dayNames = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+                dayNames.forEach(day => {
+                    const dayHeader = document.createElement('div');
+                    dayHeader.className = 'calendar-day-header';
+                    dayHeader.textContent = day;
+                    calendarGrid.appendChild(dayHeader);
+                });
+                
+                // Get first day of month and number of days in month
+                const firstDay = new Date(year, month, 1).getDay();
+                const daysInMonth = new Date(year, month + 1, 0).getDate();
+                
+                // Add empty cells for days before first day of month
+                for (let i = 0; i < firstDay; i++) {
+                    const emptyDay = document.createElement('div');
+                    emptyDay.className = 'calendar-day empty';
+                    calendarGrid.appendChild(emptyDay);
+                }
+                
+                // Add days of month
+                for (let i = 1; i <= daysInMonth; i++) {
+                    const day = document.createElement('div');
+                    day.className = 'calendar-day';
+                    
+                    const dayNumber = document.createElement('div');
+                    dayNumber.className = 'day-number';
+                    dayNumber.textContent = i;
+                    
+                    const dayStatus = document.createElement('div');
+                    dayStatus.className = 'day-status';
+                    
+                    // Randomly assign status for demo purposes
+                    const random = Math.random();
+                    if (random < 0.7) {
+                        dayStatus.className += ' smoke-free';
+                        dayStatus.innerHTML = '<i class="fas fa-check"></i>';
+                    } else if (random < 0.9) {
+                        dayStatus.className += ' smoked';
+                        dayStatus.innerHTML = '<i class="fas fa-smoking"></i>';
+                    }
+                    
+                    day.appendChild(dayNumber);
+                    day.appendChild(dayStatus);
+                    calendarGrid.appendChild(day);
+                    
+                    // Add click event to day
+                    day.addEventListener('click', function() {
+                        // Set log date to selected day
+                        const selectedDate = new Date(year, month, i);
+                        document.getElementById('log-date').valueAsDate = selectedDate;
+                        
+                        // Scroll to daily log section
+                        document.querySelector('.daily-log').scrollIntoView({ behavior: 'smooth' });
+                    });
+                }
+            }
+            
+            // Initialize calendar with current month
+            const currentDate = new Date();
+            let currentYear = currentDate.getFullYear();
+            let currentMonth = currentDate.getMonth();
+            
+            generateCalendar(currentYear, currentMonth);
+            
+            // Update current month display
+            function updateCurrentMonthDisplay() {
+                const monthNames = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+                document.getElementById('current-month').textContent = `${monthNames[currentMonth]} ${currentYear}`;
+            }
+            
+            updateCurrentMonthDisplay();
+            
+            // Previous month button
+            document.getElementById('prev-month').addEventListener('click', function() {
+                currentMonth--;
+                if (currentMonth < 0) {
+                    currentMonth = 11;
+                    currentYear--;
+                }
+                generateCalendar(currentYear, currentMonth);
+                updateCurrentMonthDisplay();
+            });
+            
+            // Next month button
+            document.getElementById('next-month').addEventListener('click', function() {
+                currentMonth++;
+                if (currentMonth > 11) {
+                    currentMonth = 0;
+                    currentYear++;
+                }
+                generateCalendar(currentYear, currentMonth);
+                updateCurrentMonthDisplay();
+            });
+            
+            // Set today's date as default for log date
+            document.getElementById('log-date').valueAsDate = new Date();
+            
+            // Initialize progress summary with demo data
+            document.getElementById('smoke-free-days').textContent = '15';
+            document.getElementById('cigarettes-not-smoked').textContent = '300';
+            document.getElementById('money-saved').textContent = '750 ريال';
+            document.getElementById('health-regained').textContent = '25%';
+            
+            // Save log button
+            document.getElementById('save-log').addEventListener('click', function() {
+                alert('تم حفظ السجل اليومي بنجاح!');
+            });
+            
+            // Save plan button
+            document.getElementById('save-plan').addEventListener('click', function() {
+                alert('تم حفظ خطة الإقلاع بنجاح!');
+            });
+            
+            // Print plan button
+            document.getElementById('print-plan').addEventListener('click', function() {
+                alert('جاري إعداد الخطة للطباعة...');
+                // In a real implementation, this would trigger the print dialog
+            });
+            
+            // Share plan button
+            document.getElementById('share-plan').addEventListener('click', function() {
+                alert('يمكنك مشاركة خطتك مع المرشد الأكاديمي أو فريق عيادة الإقلاع عن التدخين.');
+            });
+        });
+    </script>
+</body>
+</html>

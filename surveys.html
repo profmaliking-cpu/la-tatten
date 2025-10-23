@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استبيانات البحث - برنامج الإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="../images/logo.png" alt="شعار برنامج الإقلاع عن التدخين">
+                <h1>برنامج الإقلاع عن التدخين</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                    <li><a href="../index.html#interactive">التعلم التفاعلي</a></li>
+                    <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                    <li><a href="../login.html" class="btn btn-secondary">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Survey Header -->
+    <section class="module-header">
+        <div class="container">
+            <h1>استبيانات البحث</h1>
+            <p>ساهم في تطوير برنامج الإقلاع عن التدخين من خلال المشاركة في استبياناتنا البحثية</p>
+        </div>
+    </section>
+
+    <!-- Survey Content -->
+    <section class="survey-content-section">
+        <div class="container">
+            <div class="intro-text">
+                <p>تعد المشاركة في استبياناتنا البحثية جزءاً مهماً من برنامج الإقلاع عن التدخين. من خلال مشاركتك، تساعدنا على فهم أنماط التدخين بين طلاب الجامعة، وتقييم فعالية البرنامج، وتطويره بشكل مستمر. جميع البيانات التي يتم جمعها سرية وتستخدم لأغراض البحث العلمي فقط.</p>
+            </div>
+
+            <div class="surveys-container">
+                <div class="surveys-tabs">
+                    <div class="tab active" data-tab="pre-survey">استبيان ما قبل البرنامج</div>
+                    <div class="tab" data-tab="post-survey">استبيان ما بعد البرنامج</div>
+                    <div class="tab" data-tab="follow-up-survey">استبيان المتابعة</div>
+                    <div class="tab" data-tab="research-dashboard">لوحة بيانات البحث</div>
+                </div>
+
+                <div class="surveys-content">
+                    <!-- Pre-Program Survey -->
+                    <div class="tab-content active" id="pre-survey">
+                        <h2>استبيان ما قبل البرنامج</h2>
+                        <p>يرجى ملء هذا الاستبيان قبل البدء في برنامج الإقلاع عن التدخين. سيساعدنا ذلك على فهم عاداتك التدخينية ومستوى معرفتك الحالي.</p>
+                        
+                        <form id="pre-survey-form">
+                            <div class="form-section">
+                                <h3>المعلومات الديموغرافية</h3>
+                                
+                                <div class="form-group">
+                                    <label for="age">العمر</label>
+                                    <select id="age" name="age" required>
+                                        <option value="">اختر</option>
+                                        <option value="18-20">18-20</option>
+                                        <option value="21-23">21-23</option>
+                                        <option value="24-26">24-26</option>
+                                        <option value="27-30">27-30</option>
+                                        <option value="above-30">أكثر من 30</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="gender">الجنس</label>
+                                    <select id="gender" name="gender" required>
+                                        <option value="">اختر</option>
+                                        <option value="male">ذكر</option>
+                                        <option value="female">أنثى</option>
+                                        <option value="other">أفضل عدم التحديد</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="academic-year">السنة الدراسية</label>
+                                    <select id="academic-year" name="academic-year" required>
+                                        <option value="">اختر</option>
+                                        <option value="prep">السنة التحضيرية</option>
+                                        <option value="first">السنة الأولى</option>
+                                        <option value="second">السنة الثانية</option>
+                                        <option value="third">السنة الثالثة</option>
+                                        <option value="fourth">السنة الرابعة</option>
+                                        <option value="fifth">السنة الخامسة</option>
+                                        <option value="sixth">السنة السادسة</option>
+                                        <option value="masters">دراسات عليا - ماجستير</option>
+                                        <option value="phd">دراسات عليا - دكتوراه</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="college">الكلية</label>
+                                    <select id="college" name="college" required>
+                                        <option value="">اختر</option>
+                                        <option value="medicine">كلية الطب</option>
+                                        <option value="applied-medical-sciences">كلية العلوم الطبية التطبيقية</option>
+                                        <option value="dentistry">كلية طب الأسنان</option>
+                                        <option value="pharmacy">كلية الصيدلة</option>
+                                        <option value="nursing">كلية التمريض</option>
+                                        <option value="engineering">كلية الهندسة</option>
+                                        <option value="computing">كلية الحاسبات وتقنية المعلومات</option>
+                                        <option value="science">كلية العلوم</option>
+                                        <option value="economics">كلية الاقتصاد والإدارة</option>
+                                        <option value="arts">كلية الآداب والعلوم الإنسانية</option>
+                                        <option value="law">كلية الحقوق</option>
+                                        <option value="education">كلية التربية</option>
+                                        <option value="other">أخرى</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>عادات التدخين</h3>
+                                
+                                <div class="form-group">
+                                    <label for="smoking-status">حالة التدخين الحالية</label>
+                                    <select id="smoking-status" name="smoking-status" required>
+                                        <option value="">اختر</option>
+                                        <option value="daily">مدخن يومي</option>
+                                        <option value="occasional">مدخن متقطع (ليس يومياً)</option>
+                                        <option value="former">مدخن سابق (أقلعت عن التدخين)</option>
+                                        <option value="never">لم أدخن أبداً</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label for="smoking-years">منذ متى وأنت تدخن؟</label>
+                                    <select id="smoking-years" name="smoking-years">
+                                        <option value="">اختر</option>
+                                        <option value="less-than-1">أقل من سنة</option>
+                                        <option value="1-3">1-3 سنوات</option>
+                                        <option value="4-6">4-6 سنوات</option>
+                                        <option value="7-10">7-10 سنوات</option>
+                                        <option value="more-than-10">أكثر من 10 سنوات</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label for="cigarettes-per-day">كم سيجارة تدخن يومياً؟</label>
+                                    <select id="cigarettes-per-day" name="cigarettes-per-day">
+                                        <option value="">اختر</option>
+                                        <option value="1-5">1-5 سجائر</option>
+                                        <option value="6-10">6-10 سجائر</option>
+                                        <option value="11-20">11-20 سيجارة (علبة واحدة)</option>
+                                        <option value="21-40">21-40 سيجارة (علبتان)</option>
+                                        <option value="more-than-40">أكثر من 40 سيجارة</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>ما هي منتجات التبغ التي تستخدمها؟ (يمكن اختيار أكثر من إجابة)</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-cigarettes" name="tobacco-products" value="cigarettes">
+                                            <label for="product-cigarettes">السجائر العادية</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-e-cigarettes" name="tobacco-products" value="e-cigarettes">
+                                            <label for="product-e-cigarettes">السجائر الإلكترونية</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-hookah" name="tobacco-products" value="hookah">
+                                            <label for="product-hookah">الشيشة (النرجيلة)</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-cigars" name="tobacco-products" value="cigars">
+                                            <label for="product-cigars">السيجار</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-pipe" name="tobacco-products" value="pipe">
+                                            <label for="product-pipe">الغليون</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-smokeless" name="tobacco-products" value="smokeless">
+                                            <label for="product-smokeless">التبغ غير المدخن (الشمة)</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-heated" name="tobacco-products" value="heated">
+                                            <label for="product-heated">منتجات التبغ المسخن</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="product-none" name="tobacco-products" value="none">
+                                            <label for="product-none">لا أستخدم أي منتجات تبغ</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label for="first-cigarette">متى تدخن أول سيجارة بعد الاستيقاظ؟</label>
+                                    <select id="first-cigarette" name="first-cigarette">
+                                        <option value="">اختر</option>
+                                        <option value="within-5">خلال 5 دقائق</option>
+                                        <option value="6-30">6-30 دقيقة</option>
+                                        <option value="31-60">31-60 دقيقة</option>
+                                        <option value="after-60">بعد أكثر من ساعة</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label>ما هي المحفزات الرئيسية للتدخين لديك؟ (يمكن اختيار أكثر من إجابة)</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-stress" name="smoking-triggers" value="stress">
+                                            <label for="trigger-stress">التوتر والقلق</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-social" name="smoking-triggers" value="social">
+                                            <label for="trigger-social">المناسبات الاجتماعية</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-after-meal" name="smoking-triggers" value="after-meal">
+                                            <label for="trigger-after-meal">بعد الوجبات</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-coffee" name="smoking-triggers" value="coffee">
+                                            <label for="trigger-coffee">مع القهوة أو الشاي</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-boredom" name="smoking-triggers" value="boredom">
+                                            <label for="trigger-boredom">الملل وأوقات الفراغ</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-alcohol" name="smoking-triggers" value="alcohol">
+                                            <label for="trigger-alcohol">مع المشروبات الكحولية</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-driving" name="smoking-triggers" value="driving">
+                                            <label for="trigger-driving">أثناء القيادة</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-morning" name="smoking-triggers" value="morning">
+                                            <label for="trigger-morning">في الصباح بعد الاستيقاظ</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="trigger-other" name="smoking-triggers" value="other">
+                                            <label for="trigger-other">أخرى</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>محاولات الإقلاع السابقة</h3>
+                                
+                                <div class="form-group smoker-only">
+                                    <label for="previous-attempts">كم مرة حاولت الإقلاع عن التدخين سابقاً؟</label>
+                                    <select id="previous-attempts" name="previous-attempts">
+                                        <option value="">اختر</option>
+                                        <option value="never">لم أحاول من قبل</option>
+                                        <option value="1-2">1-2 مرات</option>
+                                        <option value="3-5">3-5 مرات</option>
+                                        <option value="more-than-5">أكثر من 5 مرات</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label for="longest-quit">ما هي أطول فترة استطعت فيها الإقلاع عن التدخين؟</label>
+                                    <select id="longest-quit" name="longest-quit">
+                                        <option value="">اختر</option>
+                                        <option value="never">لم أقلع من قبل</option>
+                                        <option value="less-than-week">أقل من أسبوع</option>
+                                        <option value="1-4-weeks">1-4 أسابيع</option>
+                                        <option value="1-6-months">1-6 أشهر</option>
+                                        <option value="more-than-6-months">أكثر من 6 أشهر</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label>ما هي الطرق التي استخدمتها في محاولات الإقلاع السابقة؟ (يمكن اختيار أكثر من إجابة)</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-cold-turkey" name="quit-methods" value="cold-turkey">
+                                            <label for="method-cold-turkey">الإقلاع الفوري (التوقف التام)</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-gradual" name="quit-methods" value="gradual">
+                                            <label for="method-gradual">الإقلاع التدريجي (تقليل عدد السجائر تدريجياً)</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-nrt" name="quit-methods" value="nrt">
+                                            <label for="method-nrt">بدائل النيكوتين (اللصقات، العلكة، إلخ)</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-medication" name="quit-methods" value="medication">
+                                            <label for="method-medication">الأدوية (مثل Champix أو Zyban)</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-counseling" name="quit-methods" value="counseling">
+                                            <label for="method-counseling">الاستشارة النفسية</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-alternative" name="quit-methods" value="alternative">
+                                            <label for="method-alternative">الطب البديل (الإبر الصينية، التنويم المغناطيسي، إلخ)</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-e-cigarettes" name="quit-methods" value="e-cigarettes">
+                                            <label for="method-e-cigarettes">السجائر الإلكترونية</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-apps" name="quit-methods" value="apps">
+                                            <label for="method-apps">تطبيقات الهاتف المحمول</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="method-none" name="quit-methods" value="none">
+                                            <label for="method-none">لم أحاول الإقلاع من قبل</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label>ما هي أسباب فشل محاولات الإقلاع السابقة؟ (يمكن اختيار أكثر من إجابة)</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-withdrawal" name="failure-reasons" value="withdrawal">
+                                            <label for="failure-withdrawal">أعراض انسحاب النيكوتين</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-stress" name="failure-reasons" value="stress">
+                                            <label for="failure-stress">التوتر والضغط النفسي</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-weight" name="failure-reasons" value="weight">
+                                            <label for="failure-weight">زيادة الوزن</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-social" name="failure-reasons" value="social">
+                                            <label for="failure-social">الضغط الاجتماعي</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-habit" name="failure-reasons" value="habit">
+                                            <label for="failure-habit">قوة العادة</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-motivation" name="failure-reasons" value="motivation">
+                                            <label for="failure-motivation">نقص الدافع</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-support" name="failure-reasons" value="support">
+                                            <label for="failure-support">نقص الدعم</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="failure-none" name="failure-reasons" value="none">
+                                            <label for="failure-none">لم أحاول الإقلاع من قبل</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>المعرفة والمواقف</h3>
+                                
+                                <div class="form-group">
+                                    <label>ما مدى معرفتك بمخاطر التدخين على الصحة؟</label>
+                                    <div class="radio-group">
+                                        <div class="radio-item">
+                                            <input type="radio" id="knowledge-very-low" name="health-knowledge" value="very-low" required>
+                                            <label for="knowledge-very-low">منخفضة جداً</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="knowledge-low" name="health-knowledge" value="low">
+                                            <label for="knowledge-low">منخفضة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="knowledge-moderate" name="health-knowledge" value="moderate">
+                                            <label for="knowledge-moderate">متوسطة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="knowledge-high" name="health-knowledge" value="high">
+                                            <label for="knowledge-high">عالية</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="knowledge-very-high" name="health-knowledge" value="very-high">
+                                            <label for="knowledge-very-high">عالية جداً</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>ما مدى معرفتك بطرق الإقلاع عن التدخين؟</label>
+                                    <div class="radio-group">
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-knowledge-very-low" name="quit-knowledge" value="very-low" required>
+                                            <label for="quit-knowledge-very-low">منخفضة جداً</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-knowledge-low" name="quit-knowledge" value="low">
+                                            <label for="quit-knowledge-low">منخفضة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-knowledge-moderate" name="quit-knowledge" value="moderate">
+                                            <label for="quit-knowledge-moderate">متوسطة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-knowledge-high" name="quit-knowledge" value="high">
+                                            <label for="quit-knowledge-high">عالية</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-knowledge-very-high" name="quit-knowledge" value="very-high">
+                                            <label for="quit-knowledge-very-high">عالية جداً</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label>ما مدى رغبتك في الإقلاع عن التدخين حالياً؟</label>
+                                    <div class="radio-group">
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-desire-very-low" name="quit-desire" value="very-low">
+                                            <label for="quit-desire-very-low">منخفضة جداً</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-desire-low" name="quit-desire" value="low">
+                                            <label for="quit-desire-low">منخفضة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-desire-moderate" name="quit-desire" value="moderate">
+                                            <label for="quit-desire-moderate">متوسطة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-desire-high" name="quit-desire" value="high">
+                                            <label for="quit-desire-high">عالية</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-desire-very-high" name="quit-desire" value="very-high">
+                                            <label for="quit-desire-very-high">عالية جداً</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group smoker-only">
+                                    <label>ما مدى ثقتك في قدرتك على الإقلاع عن التدخين؟</label>
+                                    <div class="radio-group">
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-confidence-very-low" name="quit-confidence" value="very-low">
+                                            <label for="quit-confidence-very-low">منخفضة جداً</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-confidence-low" name="quit-confidence" value="low">
+                                            <label for="quit-confidence-low">منخفضة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-confidence-moderate" name="quit-confidence" value="moderate">
+                                            <label for="quit-confidence-moderate">متوسطة</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-confidence-high" name="quit-confidence" value="high">
+                                            <label for="quit-confidence-high">عالية</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="quit-confidence-very-high" name="quit-confidence" value="very-high">
+                                            <label for="quit-confidence-very-high">عالية جداً</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>توقعات البرنامج</h3>
+                                
+                                <div class="form-group">
+                                    <label>ما الذي تتوقع تحقيقه من خلال برنامج الإقلاع عن التدخين؟ (يمكن اختيار أكثر من إجابة)</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="expectation-quit" name="program-expectations" value="quit">
+                                            <label for="expectation-quit">الإقلاع التام عن التدخين</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="expectation-reduce" name="program-expectations" value="reduce">
+                                            <label for="expectation-reduce">تقليل عدد السجائر</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="expectation-knowledge" name="program-expectations" value="knowledge">
+                                            <label for="expectation-knowledge">زيادة المعرفة حول مخاطر التدخين</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="expectation-skills" name="program-expectations" value="skills">
+                                            <label for="expectation-skills">تعلم مهارات التعامل مع الرغبة الشديدة</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="expectation-support" name="program-expectations" value="support">
+                                            <label for="expectation-support">الحصول على الدعم</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="expectation-health" name="program-expectations" value="health">
+                                            <label for="expectation-health">تحسين الصحة</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="expectation-other" name="program-expectations" value="other">
+                                            <label for="expectation-other">أخرى</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="other-expectations">إذا كان لديك توقعات أخرى، يرجى ذكرها:</label>
+                                    <textarea id="other-expectations" name="other-expectations" rows="3"></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">إرسال الاستبيان</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Post-Program Survey -->
+                    <div class="tab-content" id="post-survey">
+                        <h2>استبيان ما بعد البرنامج</h2>
+                        <p>يرجى ملء هذا الاستبيان بعد إكمال برنامج الإقلاع عن التدخين. سيساعدنا ذلك على تقييم فعالية البرنامج وتحسينه.</p>
+                        
+                        <form id="post-survey-form">
+                            <!-- Similar structure to pre-survey but with different questions -->
+                            <div class="form-section">
+                                <h3>حالة التدخين الحالية</h3>
+                                
+                                <div class="form-group">
+                                    <label for="post-smoking-status">حالة التدخين الحالية بعد البرنامج</label>
+                                    <select id="post-smoking-status" name="post-smoking-status" required>
+                                        <option value="">اختر</option>
+                                        <option value="quit">أقلعت تماماً عن التدخين</option>
+                                        <option value="reduced">قللت عدد السجائر</option>
+                                        <option value="same">ما زلت أدخن بنفس المعدل</option>
+                                        <option value="increased">زاد معدل تدخيني</option>
+                                    </select>
+                                </div>
+                                
+                                <!-- More questions about current smoking status -->
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>تقييم البرنامج</h3>
+                                
+                                <div class="form-group">
+                                    <label>ما مدى رضاك عن برنامج الإقلاع عن التدخين بشكل عام؟</label>
+                                    <div class="radio-group">
+                                        <div class="radio-item">
+                                            <input type="radio" id="satisfaction-very-low" name="program-satisfaction" value="very-low" required>
+                                            <label for="satisfaction-very-low">منخفض جداً</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="satisfaction-low" name="program-satisfaction" value="low">
+                                            <label for="satisfaction-low">منخفض</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="satisfaction-moderate" name="program-satisfaction" value="moderate">
+                                            <label for="satisfaction-moderate">متوسط</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="satisfaction-high" name="program-satisfaction" value="high">
+                                            <label for="satisfaction-high">عالي</label>
+                                        </div>
+                                        <div class="radio-item">
+                                            <input type="radio" id="satisfaction-very-high" name="program-satisfaction" value="very-high">
+                                            <label for="satisfaction-very-high">عالي جداً</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- More questions about program evaluation -->
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">إرسال الاستبيان</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Follow-up Survey -->
+                    <div class="tab-content" id="follow-up-survey">
+                        <h2>استبيان المتابعة</h2>
+                        <p>يرجى ملء هذا الاستبيان بعد 3 أشهر من إكمال برنامج الإقلاع عن التدخين. سيساعدنا ذلك على تقييم الفعالية طويلة المدى للبرنامج.</p>
+                        
+                        <form id="follow-up-survey-form">
+                            <!-- Similar structure to post-survey but with focus on long-term outcomes -->
+                        </form>
+                    </div>
+
+                    <!-- Research Dashboard -->
+                    <div class="tab-content" id="research-dashboard">
+                        <h2>لوحة بيانات البحث</h2>
+                        <p>هذه اللوحة مخصصة للباحثين وأعضاء هيئة التدريس المشاركين في البرنامج. تعرض إحصائيات مجمعة من استبيانات البرنامج.</p>
+                        
+                        <div class="dashboard-login">
+                            <h3>تسجيل الدخول للباحثين</h3>
+                            <form id="researcher-login-form">
+                                <div class="form-group">
+                                    <label for="researcher-id">معرف الباحث</label>
+                                    <input type="text" id="researcher-id" name="researcher-id" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="researcher-password">كلمة المرور</label>
+                                    <input type="password" id="researcher-password" name="researcher-password" required>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary">تسجيل الدخول</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <div class="dashboard-content" style="display: none;">
+                            <div class="dashboard-filters">
+                                <h3>تصفية البيانات</h3>
+                                <div class="filter-controls">
+                                    <div class="filter-group">
+                                        <label for="filter-date-range">الفترة الزمنية</label>
+                                        <select id="filter-date-range">
+                                            <option value="all-time">كل الوقت</option>
+                                            <option value="last-month">الشهر الماضي</option>
+                                            <option value="last-3-months">آخر 3 أشهر</option>
+                                            <option value="last-6-months">آخر 6 أشهر</option>
+                                            <option value="last-year">السنة الماضية</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="filter-group">
+                                        <label for="filter-gender">الجنس</label>
+                                        <select id="filter-gender">
+                                            <option value="all">الكل</option>
+                                            <option value="male">ذكر</option>
+                                            <option value="female">أنثى</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="filter-group">
+                                        <label for="filter-age">الفئة العمرية</label>
+                                        <select id="filter-age">
+                                            <option value="all">الكل</option>
+                                            <option value="18-20">18-20</option>
+                                            <option value="21-23">21-23</option>
+                                            <option value="24-26">24-26</option>
+                                            <option value="27-30">27-30</option>
+                                            <option value="above-30">أكثر من 30</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="filter-group">
+                                        <label for="filter-college">الكلية</label>
+                                        <select id="filter-college">
+                                            <option value="all">الكل</option>
+                                            <option value="medicine">كلية الطب</option>
+                                            <option value="applied-medical-sciences">كلية العلوم الطبية التطبيقية</option>
+                                            <option value="dentistry">كلية طب الأسنان</option>
+                                            <option value="pharmacy">كلية الصيدلة</option>
+                                            <option value="nursing">كلية التمريض</option>
+                                            <option value="engineering">كلية الهندسة</option>
+                                            <option value="computing">كلية الحاسبات وتقنية المعلومات</option>
+                                            <option value="science">كلية العلوم</option>
+                                            <option value="economics">كلية الاقتصاد والإدارة</option>
+                                            <option value="arts">كلية الآداب والعلوم الإنسانية</option>
+                                            <option value="law">كلية الحقوق</option>
+                                            <option value="education">كلية التربية</option>
+                                            <option value="other">أخرى</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <button type="button" class="btn btn-primary" id="apply-filters">تطبيق التصفية</button>
+                                </div>
+                            </div>
+                            
+                            <div class="dashboard-stats">
+                                <h3>الإحصائيات العامة</h3>
+                                <div class="stats-grid">
+                                    <div class="stat-card">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <h4>إجمالي المشاركين</h4>
+                                            <div class="stat-value">1,245</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="stat-card">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-smoking"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <h4>نسبة المدخنين</h4>
+                                            <div class="stat-value">23.5%</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="stat-card">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-smoking-ban"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <h4>معدل الإقلاع</h4>
+                                            <div class="stat-value">42.8%</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="stat-card">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-chart-line"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <h4>معدل إكمال البرنامج</h4>
+                                            <div class="stat-value">78.3%</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="dashboard-charts">
+                                <div class="chart-container">
+                                    <h3>توزيع المدخنين حسب الكلية</h3>
+                                    <div class="chart" id="college-chart">
+                                        <!-- Chart will be rendered here -->
+                                        <img src="../images/sample-chart1.png" alt="رسم بياني توضيحي" class="sample-chart">
+                                    </div>
+                                </div>
+                                
+                                <div class="chart-container">
+                                    <h3>معدلات الإقلاع حسب الطريقة المستخدمة</h3>
+                                    <div class="chart" id="method-chart">
+                                        <!-- Chart will be rendered here -->
+                                        <img src="../images/sample-chart2.png" alt="رسم بياني توضيحي" class="sample-chart">
+                                    </div>
+                                </div>
+                                
+                                <div class="chart-container">
+                                    <h3>أسباب الانتكاس</h3>
+                                    <div class="chart" id="relapse-chart">
+                                        <!-- Chart will be rendered here -->
+                                        <img src="../images/sample-chart3.png" alt="رسم بياني توضيحي" class="sample-chart">
+                                    </div>
+                                </div>
+                                
+                                <div class="chart-container">
+                                    <h3>تطور معدلات الإقلاع مع الوقت</h3>
+                                    <div class="chart" id="time-chart">
+                                        <!-- Chart will be rendered here -->
+                                        <img src="../images/sample-chart4.png" alt="رسم بياني توضيحي" class="sample-chart">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="dashboard-export">
+                                <h3>تصدير البيانات</h3>
+                                <div class="export-options">
+                                    <button type="button" class="btn btn-secondary" id="export-csv">تصدير بتنسيق CSV</button>
+                                    <button type="button" class="btn btn-secondary" id="export-excel">تصدير بتنسيق Excel</button>
+                                    <button type="button" class="btn btn-secondary" id="export-pdf">تصدير بتنسيق PDF</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="research-benefits">
+                <h2>فوائد البحث العلمي</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>فهم أنماط التدخين</h3>
+                            <p>تساعد البيانات المجمعة في فهم أنماط التدخين بين طلاب الجامعة، مما يساعد في تطوير برامج وقائية مستهدفة.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>تقييم فعالية البرنامج</h3>
+                            <p>تمكننا البيانات من تقييم فعالية البرنامج في مساعدة الطلاب على الإقلاع عن التدخين، وتحديد الجوانب التي تحتاج إلى تحسين.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>تطوير استراتيجيات جديدة</h3>
+                            <p>تساعد البيانات في تطوير استراتيجيات جديدة ومبتكرة للإقلاع عن التدخين، بناءً على احتياجات وتفضيلات الطلاب.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-file-medical-alt"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>نشر الأبحاث العلمية</h3>
+                            <p>يمكن استخدام البيانات في نشر أبحاث علمية في المجلات المتخصصة، مما يعزز مكانة الجامعة في مجال مكافحة التدخين.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>التعاون مع المؤسسات الأخرى</h3>
+                            <p>تفتح البيانات المجمعة آفاقاً للتعاون مع المؤسسات الصحية والتعليمية الأخرى في مجال مكافحة التدخين.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <div class="benefit-content">
+                            <h3>دعم سياسات مكافحة التدخين</h3>
+                            <p>توفر البيانات أدلة علمية لدعم سياسات مكافحة التدخين في الجامعة والمجتمع، مما يساهم في تحقيق رؤية 2030 في مجال الصحة العامة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">
+                        <img src="../images/logo-white.png" alt="شعار برنامج الإقلاع عن التدخين">
+                    </div>
+                    <p>برنامج الإقلاع عن التدخين هو مبادرة من قسم العلاج التنفسي بجامعة الملك عبدالعزيز، يهدف إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>روابط سريعة</h3>
+                        <ul>
+                            <li><a href="../index.html#features">مميزات البرنامج</a></li>
+                            <li><a href="../index.html#modules">الوحدات التعليمية</a></li>
+                            <li><a href="../index.html#interactive">التعلم التفاعلي</a></li>
+                            <li><a href="../index.html#support">الدعم والمساعدة</a></li>
+                            <li><a href="../about.html">عن البرنامج</a></li>
+                            <li><a href="../contact.html">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>الوحدات التعليمية</h3>
+                        <ul>
+                            <li><a href="../modules/basics.html">أساسيات التبغ</a></li>
+                            <li><a href="../modules/products.html">أنواع منتجات التبغ</a></li>
+                            <li><a href="../modules/nicotine.html">النيكوتين والمخاطر الصحية</a></li>
+                            <li><a href="../modules/strategies.html">استراتيجيات الإقلاع</a></li>
+                            <li><a href="../modules/policy.html">سياسة الجامعة بشأن التبغ</a></li>
+                            <li><a href="../modules/benefits.html">فوائد الإقلاع</a></li>
+                            <li><a href="../modules/clinics.html">عيادات الدعم</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>تواصل معنا</h3>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> قسم العلاج التنفسي، كلية العلوم الطبية التطبيقية، جامعة الملك عبدالعزيز، جدة</li>
+                            <li><i class="fas fa-phone"></i> 966-12-xxxxxxx</li>
+                            <li><i class="fas fa-envelope"></i> smokingcessation@kau.edu.sa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2025 برنامج الإقلاع عن التدخين - جامعة الملك عبدالعزيز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Tab navigation
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Remove active class from all tabs
+                    document.querySelectorAll('.tab').forEach(t => {
+                        t.classList.remove('active');
+                    });
+                    
+                    // Add active class to clicked tab
+                    this.classList.add('active');
+                    
+                    // Hide all tab content
+                    document.querySelectorAll('.tab-content').forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    
+                    // Show corresponding tab content
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Show/hide smoker-only fields based on smoking status
+            document.getElementById('smoking-status').addEventListener('change', function() {
+                const smokerOnlyFields = document.querySelectorAll('.smoker-only');
+                
+                if (this.value === 'daily' || this.value === 'occasional') {
+                    smokerOnlyFields.forEach(field => {
+                        field.style.display = 'block';
+                    });
+                } else {
+                    smokerOnlyFields.forEach(field => {
+                        field.style.display = 'none';
+                    });
+                }
+            });
+            
+            // Disable "none" option when other options are selected
+            document.querySelectorAll('input[name="tobacco-products"]').forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const noneOption = document.getElementById('product-none');
+                    
+                    if (this.id !== 'product-none' && this.checked) {
+                        noneOption.checked = false;
+                        noneOption.disabled = true;
+                    } else {
+                        // Check if any other option is checked
+                        const anyOtherChecked = Array.from(document.querySelectorAll('input[name="tobacco-products"]:not(#product-none)')).some(cb => cb.checked);
+                        
+                        if (!anyOtherChecked) {
+                            noneOption.disabled = false;
+                        }
+                    }
+                });
+            });
+            
+            document.getElementById('product-none').addEventListener('change', function() {
+                if (this.checked) {
+                    // Uncheck and disable all other options
+                    document.querySelectorAll('input[name="tobacco-products"]:not(#product-none)').forEach(checkbox => {
+                        checkbox.checked = false;
+                        checkbox.disabled = true;
+                    });
+                } else {
+                    // Enable all other options
+                    document.querySelectorAll('input[name="tobacco-products"]:not(#product-none)').forEach(checkbox => {
+                        checkbox.disabled = false;
+                    });
+                }
+            });
+            
+            // Similar logic for other checkbox groups with "none" option
+            
+            // Form submission
+            document.getElementById('pre-survey-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // In a real implementation, this would send the data to the server
+                alert('تم إرسال الاستبيان بنجاح! شكراً لمشاركتك.');
+                
+                // Reset form
+                this.reset();
+            });
+            
+            document.getElementById('post-survey-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // In a real implementation, this would send the data to the server
+                alert('تم إرسال الاستبيان بنجاح! شكراً لمشاركتك.');
+                
+                // Reset form
+                this.reset();
+            });
+            
+            // Researcher login
+            document.getElementById('researcher-login-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // In a real implementation, this would authenticate the researcher
+                // For demo purposes, we'll just show the dashboard content
+                document.querySelector('.dashboard-login').style.display = 'none';
+                document.querySelector('.dashboard-content').style.display = 'block';
+            });
+            
+            // Apply filters button
+            document.getElementById('apply-filters').addEventListener('click', function() {
+                // In a real implementation, this would update the dashboard based on the selected filters
+                alert('تم تطبيق التصفية بنجاح!');
+            });
+            
+            // Export buttons
+            document.getElementById('export-csv').addEventListener('click', function() {
+                alert('جاري تصدير البيانات بتنسيق CSV...');
+            });
+            
+            document.getElementById('export-excel').addEventListener('click', function() {
+                alert('جاري تصدير البيانات بتنسيق Excel...');
+            });
+            
+            document.getElementById('export-pdf').addEventListener('click', function() {
+                alert('جاري تصدير البيانات بتنسيق PDF...');
+            });
+        });
+    </script>
+</body>
+</html>

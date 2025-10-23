@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن - برنامج LATATAN للإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .about-section {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .founder-section {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        @media (min-width: 768px) {
+            .founder-section {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+        
+        .founder-image {
+            flex: 0 0 300px;
+            text-align: center;
+        }
+        
+        .founder-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .founder-info {
+            flex: 1;
+        }
+        
+        .founder-info h3 {
+            color: #2c3e50;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+        
+        .founder-info p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: #3498db;
+            top: 0;
+            bottom: 0;
+            right: 50%;
+            margin-right: -3px;
+        }
+        
+        .timeline-container {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -12px;
+            background-color: white;
+            border: 4px solid #3498db;
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        
+        .left {
+            right: 0;
+        }
+        
+        .right {
+            right: 50%;
+        }
+        
+        .right::after {
+            right: -12px;
+        }
+        
+        .left::after {
+            left: -12px;
+        }
+        
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: white;
+            position: relative;
+            border-radius: 6px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .timeline-content h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        .timeline-content p {
+            margin-bottom: 0;
+        }
+        
+        .timeline-date {
+            color: #3498db;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .team-member {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+        
+        .team-member img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .team-member-info {
+            padding: 20px;
+        }
+        
+        .team-member-info h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+        
+        .team-member-info p {
+            margin-top: 0;
+            color: #7f8c8d;
+        }
+        
+        .team-member-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .team-member-social a {
+            color: #3498db;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+        
+        .team-member-social a:hover {
+            color: #2980b9;
+        }
+        
+        .vision-mission {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        @media (min-width: 768px) {
+            .vision-mission {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .vision, .mission {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .vision h3, .mission h3 {
+            margin-top: 0;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+        }
+        
+        .vision h3 i, .mission h3 i {
+            margin-left: 10px;
+            color: #3498db;
+        }
+        
+        .achievements {
+            margin-top: 40px;
+        }
+        
+        .achievement-item {
+            display: flex;
+            margin-bottom: 20px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .achievement-icon {
+            flex: 0 0 60px;
+            height: 60px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-left: 20px;
+        }
+        
+        .achievement-content {
+            flex: 1;
+        }
+        
+        .achievement-content h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .achievement-content p {
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .timeline::after {
+                right: 31px;
+            }
+            
+            .timeline-container {
+                width: 100%;
+                padding-right: 70px;
+                padding-left: 25px;
+            }
+            
+            .timeline-container::after {
+                right: 18px;
+            }
+            
+            .left::after, .right::after {
+                right: 18px;
+            }
+            
+            .right {
+                right: 0%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="شعار برنامج LATATAN للإقلاع عن التدخين">
+                <h1>برنامج LATATAN للإقلاع عن التدخين</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="index.html#modules">الوحدات التعليمية</a></li>
+                    <li><a href="index.html#interactive">التعلم التفاعلي</a></li>
+                    <li><a href="index.html#support">الدعم والمساعدة</a></li>
+                    <li><a href="login.html" class="btn btn-secondary">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Header -->
+    <section class="module-header">
+        <div class="container">
+            <h1>من نحن</h1>
+            <p>نبذة عن برنامج LATATAN للإقلاع عن التدخين ومؤسسه الدكتور مالك الذبياني</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content-section">
+        <div class="about-container">
+            <div class="about-section">
+                <h2>نبذة عن البرنامج</h2>
+                <p>برنامج LATATAN للإقلاع عن التدخين هو مبادرة رائدة أطلقها قسم العلاج التنفسي بكلية العلوم الطبية التطبيقية في جامعة الملك عبدالعزيز، بقيادة سعادة الدكتور مالك الذبياني. يهدف البرنامج إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره من خلال منهجية علمية متكاملة ومستدامة.</p>
+                
+                <p>تتميز هذه المبادرة بكونها جزءاً من متطلبات التسجيل في الجامعة، مما يضمن وصولها إلى جميع الطلاب والطالبات المستجدين. كما تتميز بإمكانية الوصول إليها على مدار الساعة وطوال أيام الأسبوع من خلال نظام الجامعة الإلكتروني، مما يتيح للطلاب الوصول إليها في أي وقت ومن أي مكان.</p>
+                
+                <p>يعتبر برنامج LATATAN استكمالاً للجهود المتميزة التي قدمها قسم العلاج التنفسي لتعزيز الوعي بمخاطر التدخين، وهو الخطوة الأولى قبل إنشاء تطبيق متخصص وعيادة للإقلاع عن التدخين عن بعد، بإشراف الكلية وقسم العلاج التنفسي.</p>
+                
+                <div class="founder-section">
+                    <div class="founder-image">
+                        <img src="images/dr_malik.jpg" alt="صورة الدكتور مالك الذبياني">
+                    </div>
+                    <div class="founder-info">
+                        <h3>الدكتور مالك الذبياني</h3>
+                        <p>يعد سعادة الدكتور مالك الذبياني من أبرز الكفاءات الوطنية في مجال العلاج التنفسي والصحة العامة. حصل على درجة الدكتوراه في العلاج التنفسي من جامعة مرموقة، وله العديد من الأبحاث والدراسات المنشورة في مجال مكافحة التدخين وأمراض الجهاز التنفسي.</p>
+                        
+                        <p>شغل الدكتور مالك الذبياني منصب رئيس قسم العلاج التنفسي بكلية العلوم الطبية التطبيقية في جامعة الملك عبدالعزيز، وقاد العديد من المبادرات الرائدة في مجال مكافحة التدخين وتعزيز الصحة التنفسية. كما شارك في العديد من المؤتمرات والندوات المحلية والدولية في مجال تخصصه.</p>
+                        
+                        <p>يؤمن الدكتور مالك الذبياني بأهمية التوعية الصحية ودورها في بناء مجتمع صحي، ويسعى من خلال برنامج LATATAN إلى تحقيق رؤيته في مساعدة الشباب على الإقلاع عن التدخين وتبني نمط حياة صحي. كما يحرص على تطبيق أحدث الأساليب العلمية والتقنية في مجال مكافحة التدخين وعلاج إدمان النيكوتين.</p>
+                        
+                        <p>يتميز الدكتور مالك الذبياني بشغفه بالتعليم والبحث العلمي، وحرصه على نقل خبراته ومعارفه إلى طلابه وزملائه. كما يتميز بقدرته على التواصل الفعال مع مختلف فئات المجتمع، وإيصال المعلومات الصحية بأسلوب سهل ومبسط.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-section">
+                <h2>تاريخ البرنامج</h2>
+                <p>مر برنامج LATATAN للإقلاع عن التدخين بمراحل تطور متعددة منذ فكرته الأولى وحتى إطلاقه بشكله الحالي. فيما يلي نبذة عن أهم المحطات في تاريخ البرنامج:</p>
+                
+                <div class="timeline">
+                    <div class="timeline-container left">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2020</span>
+                            <h3>بداية الفكرة</h3>
+                            <p>بدأت فكرة البرنامج كمبادرة من قسم العلاج التنفسي لتعزيز الوعي بمخاطر التدخين بين طلاب وطالبات الجامعة.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-container right">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021</span>
+                            <h3>المبادرات الأولى</h3>
+                            <p>تم إطلاق عدة مبادرات توعوية حول مخاطر التدخين، شملت محاضرات وورش عمل وحملات توعية في الحرم الجامعي.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-container left">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022</span>
+                            <h3>توقف المبادرات</h3>
+                            <p>توقفت المبادرات السابقة بعد تحقيق أهدافها الأولية، مما دفع إلى التفكير في برنامج أكثر استدامة وفعالية.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-container right">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023</span>
+                            <h3>تطوير الفكرة</h3>
+                            <p>بدأ الدكتور مالك الذبياني في تطوير فكرة برنامج LATATAN كمبادرة مستدامة تدمج في نظام التسجيل بالجامعة.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-container left">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h3>تصميم البرنامج</h3>
+                            <p>تم تصميم محتوى البرنامج وهيكله التعليمي، وإجراء دراسات استطلاعية لقياس احتياجات الطلاب والطالبات.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-container right">
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025</span>
+                            <h3>إطلاق البرنامج</h3>
+                            <p>تم إطلاق برنامج LATATAN بشكله الحالي كجزء من متطلبات التسجيل في الجامعة، مع خطة للتطوير المستمر.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-section">
+                <h2>فريق العمل</h2>
+                <p>يضم برنامج LATATAN نخبة من الكفاءات المتخصصة في مجالات العلاج التنفسي والصحة العامة وتقنية المعلومات، يعملون معاً لتحقيق رؤية البرنامج في مساعدة الطلاب والطالبات على الإقلاع عن التدخين.</p>
+                
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="images/team1.jpg" alt="صورة عضو الفريق">
+                        <div class="team-member-info">
+                            <h3>د. مالك الذبياني</h3>
+                            <p>مؤسس البرنامج ورئيس الفريق</p>
+                            <div class="team-member-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/team2.jpg" alt="صورة عضو الفريق">
+                        <div class="team-member-info">
+                            <h3>د. سارة الأحمدي</h3>
+                            <p>أخصائية علاج تنفسي</p>
+                            <div class="team-member-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/team3.jpg" alt="صورة عضو الفريق">
+                        <div class="team-member-info">
+                            <h3>د. أحمد العمري</h3>
+                            <p>أخصائي صحة عامة</p>
+                            <div class="team-member-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/team4.jpg" alt="صورة عضو الفريق">
+                        <div class="team-member-info">
+                            <h3>م. فيصل الغامدي</h3>
+                            <p>مطور تقنية المعلومات</p>
+                            <div class="team-member-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-section">
+                <h2>رؤيتنا ورسالتنا</h2>
+                
+                <div class="vision-mission">
+                    <div class="vision">
+                        <h3><i class="fas fa-eye"></i> رؤيتنا</h3>
+                        <p>نسعى إلى بناء جيل واعٍ بمخاطر التدخين، قادر على اتخاذ قرارات صحية سليمة، والمساهمة في تحقيق مجتمع جامعي خالٍ من التدخين، بما يتوافق مع رؤية المملكة 2030 في تعزيز الصحة العامة وجودة الحياة.</p>
+                    </div>
+                    <div class="mission">
+                        <h3><i class="fas fa-bullseye"></i> رسالتنا</h3>
+                        <p>توفير برنامج تعليمي متكامل ومستدام للإقلاع عن التدخين، يعتمد على أحدث الأساليب العلمية والتقنية، ويكون متاحاً لجميع طلاب وطالبات الجامعة، مع توفير الدعم المستمر والمتابعة الفعالة لضمان نجاح عملية الإقلاع.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-section">
+                <h2>إنجازاتنا</h2>
+                <p>حقق برنامج LATATAN العديد من الإنجازات منذ إطلاقه، ونسعى باستمرار إلى تطوير البرنامج وتحقيق المزيد من النجاحات.</p>
+                
+                <div class="achievements">
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>الوصول إلى جميع الطلاب المستجدين</h3>
+                            <p>نجح البرنامج في الوصول إلى جميع الطلاب والطالبات المستجدين في الجامعة من خلال دمجه في نظام التسجيل.</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>زيادة الوعي بمخاطر التدخين</h3>
+                            <p>ساهم البرنامج في زيادة الوعي بمخاطر التدخين بين طلاب وطالبات الجامعة، وتغيير المفاهيم الخاطئة حول التدخين.</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>دعم المدخنين في رحلة الإقلاع</h3>
+                            <p>قدم البرنامج الدعم اللازم للطلاب والطالبات الراغبين في الإقلاع عن التدخين، من خلال توفير المعلومات والأدوات والموارد اللازمة.</p>
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3>الاعتراف بالبرنامج كنموذج رائد</h3>
+                            <p>تم الاعتراف ببرنامج LATATAN كنموذج رائد في مجال مكافحة التدخين على مستوى الجامعات السعودية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-section">
+                <h2>تواصل معنا</h2>
+                <p>نرحب بتواصلكم واستفساراتكم حول برنامج LATATAN للإقلاع عن التدخين. يمكنكم التواصل معنا من خلال:</p>
+                
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> العنوان: قسم العلاج التنفسي، كلية العلوم الطبية التطبيقية، جامعة الملك عبدالعزيز، جدة، المملكة العربية السعودية</p>
+                    <p><i class="fas fa-phone"></i> الهاتف: 966-12-xxxxxxx</p>
+                    <p><i class="fas fa-envelope"></i> البريد الإلكتروني: latatan@kau.edu.sa</p>
+                    <p><i class="fas fa-globe"></i> الموقع الإلكتروني: www.latatan.kau.edu.sa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">
+                        <img src="images/logo-white.png" alt="شعار برنامج LATATAN للإقلاع عن التدخين">
+                    </div>
+                    <p>برنامج LATATAN للإقلاع عن التدخين هو مبادرة من قسم العلاج التنفسي بجامعة الملك عبدالعزيز، يهدف إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>روابط سريعة</h3>
+                        <ul>
+                            <li><a href="index.html#features">مميزات البرنامج</a></li>
+                            <li><a href="index.html#modules">الوحدات التعليمية</a></li>
+                            <li><a href="index.html#interactive">التعلم التفاعلي</a></li>
+                            <li><a href="index.html#support">الدعم والمساعدة</a></li>
+                            <li><a href="about.html">من نحن</a></li>
+                            <li><a href="contact.html">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>الوحدات التعليمية</h3>
+                        <ul>
+                            <li><a href="modules/basics.html">أساسيات التبغ</a></li>
+                            <li><a href="modules/products.html">أنواع منتجات التبغ</a></li>
+                            <li><a href="modules/nicotine.html">النيكوتين والمخاطر الصحية</a></li>
+                            <li><a href="modules/strategies.html">استراتيجيات الإقلاع</a></li>
+                            <li><a href="modules/policy.html">سياسة الجامعة بشأن التبغ</a></li>
+                            <li><a href="modules/benefits.html">فوائد الإقلاع</a></li>
+                            <li><a href="modules/clinics.html">عيادات الدعم</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="footer-links">
+                        <h3>تواصل معنا</h3>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> قسم العلاج التنفسي، كلية العلوم الطبية التطبيقية، جامعة الملك عبدالعزيز، جدة</li>
+                            <li><i class="fas fa-phone"></i> 966-12-xxxxxxx</li>
+                            <li><i class="fas fa-envelope"></i> latatan@kau.edu.sa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2025 برنامج LATATAN للإقلاع عن التدخين - جامعة الملك عبدالعزيز</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

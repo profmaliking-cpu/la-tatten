@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#673AB7">
+    <title>التسجيل - برنامج La-tatten للإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .registration-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .registration-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .registration-intro h2 {
+            color: #673AB7;
+            margin-bottom: 15px;
+        }
+        
+        .registration-intro p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="tel"],
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            font-family: 'Almarai', sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #673AB7;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(103, 58, 183, 0.2);
+        }
+        
+        .radio-group {
+            display: flex;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        
+        .radio-item {
+            display: flex;
+            align-items: center;
+        }
+        
+        .radio-item input[type="radio"] {
+            margin-left: 8px;
+        }
+        
+        .submit-button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background-color: #673AB7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 30px;
+            font-family: 'Almarai', sans-serif;
+        }
+        
+        .submit-button:hover {
+            background-color: #5e35b1;
+        }
+        
+        .message {
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            display: none;
+        }
+        
+        .message.success {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border: 1px solid #c8e6c9;
+        }
+        
+        .message.error {
+            background-color: #ffebee;
+            color: #c62828;
+            border: 1px solid #ffcdd2;
+        }
+        
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="شعار برنامج La-tatten للإقلاع عن التدخين">
+                <h1>برنامج La-tatten للإقلاع عن التدخين</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="index.html#about">عن البرنامج</a></li>
+                    <li><a href="index.html#features">مميزات البرنامج</a></li>
+                    <li><a href="dr_malik.html">مدير البرنامج</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="registration-container">
+                <div class="registration-intro">
+                    <h2>التسجيل في برنامج La-tatten للإقلاع عن التدخين</h2>
+                    <p>مرحباً بك في برنامج La-tatten للإقلاع عن التدخين. يرجى ملء النموذج أدناه للتسجيل في البرنامج والحصول على شهادة معتمدة بعد اجتياز الاختبار النهائي.</p>
+                </div>
+                
+                <div id="message-container" class="message"></div>
+                
+                <form id="registration-form">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>الجنس *</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="male" name="gender" value="male" required>
+                                <label for="male">ذكر</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">أنثى</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>الحالة *</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="student-radio" name="student-status" value="student" required>
+                                <label for="student-radio">طالب</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="non-student-radio" name="student-status" value="non-student">
+                                <label for="non-student-radio">غير طالب</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group" id="university-field" style="display: none;">
+                        <label for="university">الجامعة *</label>
+                        <input type="text" id="university" name="university">
+                    </div>
+                    
+                    <div class="form-group" id="city-field" style="display: none;">
+                        <label for="city">المدينة *</label>
+                        <input type="text" id="city" name="city">
+                    </div>
+                    
+                    <button type="submit" class="submit-button">تسجيل</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="footer-logo">
+                        <img src="images/logo-white.png" alt="شعار برنامج La-tatten للإقلاع عن التدخين">
+                        <p>برنامج La-tatten للإقلاع عن التدخين هو مبادرة من قسم العلاج التنفسي بجامعة الملك عبدالعزيز، يهدف إلى مساعدة الطلاب والطالبات على الإقلاع عن التدخين وتعزيز الوعي بمخاطره.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="index.html#about">عن البرنامج</a></li>
+                        <li><a href="index.html#features">مميزات البرنامج</a></li>
+                        <li><a href="dr_malik.html">مدير البرنامج</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h3>تواصل معنا</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> قسم العلاج التنفسي، كلية علوم التأهيل الطبي، جامعة الملك عبدالعزيز، جدة، المملكة العربية السعودية</li>
+                        <li><i class="fas fa-phone"></i> +966-12-xxxxxxx</li>
+                        <li><i class="fas fa-envelope"></i> prof.maliking@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2025 برنامج La-tatten للإقلاع عن التدخين - جامعة الملك عبدالعزيز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/registration-form.js"></script>
+</body>
+</html>

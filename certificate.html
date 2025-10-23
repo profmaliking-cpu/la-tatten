@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهادة إتمام برنامج LATATAN للإقلاع عن التدخين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@300;400;600;700&family=Tajawal:wght@300;400;500;700&display=swap">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Almarai', sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            direction: rtl;
+        }
+        
+        .certificate-container {
+            width: 210mm;
+            height: 297mm;
+            margin: 20px auto;
+            background-color: #fff;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+            padding: 20px;
+        }
+        
+        .certificate-border {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            bottom: 15px;
+            border: 2px solid #c9a44c;
+            border-radius: 5px;
+            pointer-events: none;
+        }
+        
+        .certificate-inner {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            right: 25px;
+            bottom: 25px;
+            border: 1px solid #c9a44c;
+            border-radius: 3px;
+            pointer-events: none;
+        }
+        
+        .certificate-content {
+            padding: 40px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .certificate-header {
+            margin-bottom: 30px;
+        }
+        
+        .university-logo {
+            max-width: 150px;
+            margin-bottom: 10px;
+        }
+        
+        .program-logo {
+            max-width: 120px;
+            margin-bottom: 10px;
+        }
+        
+        .certificate-title {
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 36px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .certificate-subtitle {
+            font-size: 20px;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+        
+        .certificate-body {
+            margin-bottom: 40px;
+        }
+        
+        .certificate-text {
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        
+        .student-name {
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 32px;
+            color: #3498db;
+            margin: 20px 0;
+            font-weight: 700;
+        }
+        
+        .certificate-details {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 0;
+        }
+        
+        .certificate-detail {
+            text-align: center;
+            flex: 1;
+        }
+        
+        .detail-title {
+            font-size: 16px;
+            color: #7f8c8d;
+            margin-bottom: 5px;
+        }
+        
+        .detail-value {
+            font-size: 18px;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        
+        .certificate-footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+        }
+        
+        .signature-container {
+            text-align: center;
+            flex: 1;
+        }
+        
+        .signature-image {
+            max-width: 150px;
+            margin-bottom: 10px;
+        }
+        
+        .signature-name {
+            font-weight: bold;
+            font-size: 18px;
+            color: #2c3e50;
+        }
+        
+        .signature-title {
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+        
+        .certificate-watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 100px;
+            color: rgba(201, 164, 76, 0.05);
+            font-weight: bold;
+            white-space: nowrap;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .certificate-id {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            font-size: 12px;
+            color: #95a5a6;
+        }
+        
+        .certificate-qr {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            width: 80px;
+            height: 80px;
+        }
+        
+        .certificate-verification {
+            position: absolute;
+            bottom: 40px;
+            left: 20px;
+            font-size: 12px;
+            color: #95a5a6;
+        }
+        
+        .print-button {
+            display: block;
+            margin: 20px auto;
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .print-button:hover {
+            background-color: #2980b9;
+        }
+        
+        .print-button i {
+            margin-left: 8px;
+        }
+        
+        .name-input-container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .name-input-container h2 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        
+        .name-input-container input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .name-input-container button {
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .name-input-container button:hover {
+            background-color: #2980b9;
+        }
+        
+        @media print {
+            body {
+                background-color: #fff;
+            }
+            
+            .certificate-container {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+                height: 100vh;
+            }
+            
+            .print-button, .name-input-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Name Input Form (shown if no name parameter) -->
+    <div class="name-input-container" id="name-input-container" style="display: none;">
+        <h2>إدخال الاسم للحصول على الشهادة</h2>
+        <p>الرجاء إدخال اسمك الكامل للحصول على شهادة إتمام برنامج LATATAN للإقلاع عن التدخين</p>
+        <input type="text" id="student-name-input" placeholder="الاسم الكامل" required>
+        <button id="generate-certificate-button">عرض الشهادة</button>
+    </div>
+
+    <div class="certificate-container" id="certificate-container" style="display: none;">
+        <div class="certificate-border"></div>
+        <div class="certificate-inner"></div>
+        <div class="certificate-watermark">LATATAN</div>
+        
+        <div class="certificate-content">
+            <div class="certificate-header">
+                <img src="images/kau-logo.png" alt="شعار جامعة الملك عبدالعزيز" class="university-logo">
+                <img src="images/logo.png" alt="شعار برنامج LATATAN" class="program-logo">
+                <h1 class="certificate-title">شهادة إتمام</h1>
+                <p class="certificate-subtitle">برنامج LATATAN للإقلاع عن التدخين</p>
+            </div>
+            
+            <div class="certificate-body">
+                <p class="certificate-text">تشهد جامعة الملك عبدالعزيز - قسم العلاج التنفسي – كلية علوم التأهيل الطبي أن</p>
+                <h2 class="student-name" id="student-name">الاسم الكامل للطالب</h2>
+                <p class="certificate-text">قد أتم بنجاح جميع متطلبات برنامج LATATAN للإقلاع عن التدخين، واجتاز الاختبار النهائي بتفوق، مما يؤهله للحصول على هذه الشهادة.</p>
+                
+                <div class="certificate-details">
+                    <div class="certificate-detail">
+                        <p class="detail-title">تاريخ الإصدار</p>
+                        <p class="detail-value" id="certificate-date">2025/04/05</p>
+                    </div>
+                    <div class="certificate-detail">
+                        <p class="detail-title">نتيجة الاختبار</p>
+                        <p class="detail-value" id="certificate-score">85%</p>
+                    </div>
+                    <div class="certificate-detail">
+                        <p class="detail-title">رقم الشهادة</p>
+                        <p class="detail-value" id="certificate-id">LATATAN-2025-0001</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="certificate-footer">
+                <div class="signature-container">
+                    <img src="images/signature.png" alt="توقيع الدكتور مالك عبدالملك الذبياني" class="signature-image">
+                    <p class="signature-name">د. مالك عبدالملك الذبياني</p>
+                    <p class="signature-title">مؤسِّس والمشرف العام على برنامج «لاتتن» للإقلاع عن التدخين</p>
+                    <p class="signature-title">قسم العلاج التنفسي – كلية علوم التأهيل الطبي</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="certificate-id" id="certificate-unique-id">LATATAN-2025-0001</div>
+        <div class="certificate-verification" id="certificate-verification">للتحقق من صحة الشهادة: latatan.com/verify/<span id="verification-id">LATATAN-2025-0001</span></div>
+        <div class="certificate-qr" id="certificate-qr"></div>
+    </div>
+    
+    <button class="print-button" id="print-button" style="display: none;" onclick="window.print()"><i class="fas fa-print"></i> طباعة الشهادة</button>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check for name parameter in URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const nameParam = urlParams.get('name');
+            
+            if (nameParam) {
+                // If name parameter exists, generate certificate directly
+                generateCertificate(nameParam);
+            } else {
+                // Check if name exists in localStorage
+                const storedName = localStorage.getItem('user_name');
+                
+                if (storedName) {
+                    // If name exists in localStorage, generate certificate directly
+                    generateCertificate(storedName);
+                } else {
+                    // If no name parameter or localStorage, show name input form
+                    document.getElementById('name-input-container').style.display = 'block';
+                }
+            }
+            
+            // Generate certificate button click event
+            document.getElementById('generate-certificate-button').addEventListener('click', function() {
+                const studentNameInput = document.getElementById('student-name-input');
+                const studentName = studentNameInput.value.trim();
+                
+                if (studentName === '') {
+                    alert('الرجاء إدخال اسمك الكامل للحصول على الشهادة');
+                    return;
+                }
+                
+                // Save name to localStorage
+                localStorage.setItem('user_name', studentName);
+                
+                // Generate certificate
+                generateCertificate(studentName);
+            });
+        });
+        
+        // Generate certificate function
+        function generateCertificate(name) {
+            // Get score and date from localStorage or use defaults
+            const score = localStorage.getItem('assessment_score') || 0;
+            const total = localStorage.getItem('assessment_total') || 20;
+            const date = localStorage.getItem('assessment_date') || new Date().toISOString().split('T')[0];
+            
+            // Format date
+            const formattedDate = formatDate(date);
+            
+            // Calculate percentage
+            const percentage = Math.round((score / total) * 100);
+            
+            // Generate certificate ID
+            const certificateId = generateCertificateId();
+            
+            // Update certificate with user data
+            document.getElementById('student-name').textContent = name;
+            document.getElementById('certificate-date').textContent = formattedDate;
+            document.getElementById('certificate-score').textContent = `${percentage}%`;
+            document.getElementById('certificate-id').textContent = certificateId;
+            document.getElementById('certificate-unique-id').textContent = certificateId;
+            document.getElementById('verification-id').textContent = certificateId;
+            
+            // Generate QR code
+            generateQRCode(name, certificateId, formattedDate, percentage);
+            
+            // Hide name input form and show certificate
+            document.getElementById('name-input-container').style.display = 'none';
+            document.getElementById('certificate-container').style.display = 'block';
+            document.getElementById('print-button').style.display = 'block';
+        }
+        
+        // Format date to Arabic format
+        function formatDate(dateString) {
+            const date = new Date(dateString);
+            const year = date.getFullYear();
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const day = String(date.getDate()).padStart(2, '0');
+            return `${year}/${month}/${day}`;
+        }
+        
+        // Generate certificate ID
+        function generateCertificateId() {
+            const timestamp = Date.now().toString().slice(-6);
+            const random = Math.floor(Math.random() * 10000).toString().padStart(4, '0');
+            return `LATATAN-${new Date().getFullYear()}-${timestamp}${random}`;
+        }
+        
+        // Generate QR code
+        function generateQRCode(name, id, date, score) {
+            const qrData = `اسم الطالب: ${name}\nرقم الشهادة: ${id}\nتاريخ الإصدار: ${date}\nنتيجة الاختبار: ${score}%\nبرنامج LATATAN للإقلاع عن التدخين - جامعة الملك عبدالعزيز\nللتحقق: latatan.com/verify/${id}`;
+            
+            new QRCode(document.getElementById('certificate-qr'), {
+                text: qrData,
+                width: 80,
+                height: 80,
+                colorDark: '#2c3e50',
+                colorLight: '#ffffff',
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        }
+    </script>
+</body>
+</html>
